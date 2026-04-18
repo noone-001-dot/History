@@ -1,0 +1,2164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>India's Independence — Complete Study Notes</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --saffron: #FF9933;
+    --white: #F8F4EE;
+    --green: #138808;
+    --navy: #000080;
+    --ink: #1a1209;
+    --paper: #fdf6e9;
+    --paper-dark: #f0e6cc;
+    --accent-gold: #c8962a;
+    --text-muted: #6b5c3e;
+    --border: #d4b896;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.7;
+  }
+
+  /* HERO */
+  .hero {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 60px 20px 50px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 30px,
+      rgba(255,153,51,0.05) 30px,
+      rgba(255,153,51,0.05) 60px
+    );
+  }
+  .flag-stripe {
+    height: 5px;
+    display: flex;
+  }
+  .flag-stripe .s1 { flex:1; background: var(--saffron); }
+  .flag-stripe .s2 { flex:1; background: white; }
+  .flag-stripe .s3 { flex:1; background: var(--green); }
+  .hero-inner { position: relative; z-index: 1; }
+  .hero-badge {
+    display: inline-block;
+    border: 1px solid rgba(255,153,51,0.5);
+    color: var(--saffron);
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 2px;
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.8rem);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 12px;
+    letter-spacing: -1px;
+  }
+  .hero h1 span { color: var(--saffron); }
+  .hero-sub {
+    font-size: 1rem;
+    opacity: 0.7;
+    font-weight: 300;
+    letter-spacing: 1px;
+  }
+  .chakra { font-size: 3rem; margin: 16px 0 0; opacity: 0.5; }
+
+  /* LAYOUT */
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* SECTION HEADERS */
+  .section {
+    padding: 48px 0 32px;
+    border-bottom: 1px solid var(--border);
+  }
+  .section:last-child { border-bottom: none; }
+
+  .section-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--saffron);
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 24px;
+  }
+
+  /* TIMELINE */
+  .timeline { position: relative; padding-left: 28px; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 4px;
+    bottom: 4px;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--saffron), var(--green));
+  }
+  .tl-item {
+    position: relative;
+    margin-bottom: 28px;
+  }
+  .tl-item::before {
+    content: '';
+    position: absolute;
+    left: -25px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--saffron);
+    border: 2px solid var(--paper);
+    box-shadow: 0 0 0 2px var(--saffron);
+  }
+  .tl-year {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--saffron);
+    letter-spacing: 1px;
+    margin-bottom: 3px;
+  }
+  .tl-event {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+  .tl-desc {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* FIGHTER CARDS */
+  .fighters-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .fighter-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .fighter-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  }
+  .card-header {
+    padding: 18px 20px 14px;
+    border-bottom: 3px solid var(--saffron);
+    position: relative;
+  }
+  .card-header.green-border { border-color: var(--green); }
+  .card-header.navy-border { border-color: var(--navy); }
+  .card-header.gold-border { border-color: var(--accent-gold); }
+  .fighter-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .fighter-title {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 0.5px;
+    margin-top: 2px;
+  }
+  .fighter-dates {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--saffron);
+    margin-top: 6px;
+  }
+  .card-body { padding: 16px 20px; }
+  .card-section-title {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin: 12px 0 6px;
+    font-family: 'DM Mono', monospace;
+  }
+  .card-section-title:first-child { margin-top: 0; }
+  .card-body p, .card-body li {
+    font-size: 0.82rem;
+    color: #3a2e1e;
+    line-height: 1.6;
+    margin-bottom: 3px;
+  }
+  .card-body ul { padding-left: 14px; }
+  .tag-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+  .tag {
+    font-size: 10px;
+    padding: 3px 8px;
+    border-radius: 2px;
+    font-family: 'DM Mono', monospace;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+  }
+  .tag-saffron { background: #fff3e0; color: #b35a00; border: 1px solid #ffcc80; }
+  .tag-green { background: #e8f5e9; color: #1b5e20; border: 1px solid #a5d6a7; }
+  .tag-navy { background: #e8eaf6; color: #1a237e; border: 1px solid #9fa8da; }
+  .tag-red { background: #fce4ec; color: #880e4f; border: 1px solid #f48fb1; }
+  .quote-block {
+    border-left: 3px solid var(--saffron);
+    padding: 8px 12px;
+    background: #fffbf4;
+    margin: 8px 0;
+    font-style: italic;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    font-family: 'Playfair Display', serif;
+  }
+
+  /* MOVEMENTS TABLE */
+  .movements-list { display: flex; flex-direction: column; gap: 16px; }
+  .movement-item {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 18px 22px;
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+  .movement-year {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: var(--saffron);
+    line-height: 1;
+  }
+  .movement-name {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+  .movement-desc { font-size: 0.85rem; color: var(--text-muted); }
+  .movement-impact {
+    font-size: 0.8rem;
+    margin-top: 6px;
+    color: var(--green);
+    font-weight: 600;
+  }
+
+  /* BOOKS TABLE */
+  .books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  .book-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--navy);
+    padding: 16px 18px;
+    border-radius: 0 4px 4px 0;
+  }
+  .book-title {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+  .book-author {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--saffron);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .book-desc { font-size: 0.82rem; color: var(--text-muted); }
+
+  /* CAUSES / PARTITION */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media (max-width: 600px) { .two-col { grid-template-columns: 1fr; } }
+
+  .info-box {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 20px;
+  }
+  .info-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--navy);
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  .info-box ul { padding-left: 16px; }
+  .info-box li { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 6px; }
+
+  /* QUICK FACTS */
+  .facts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+  }
+  .fact-card {
+    background: var(--navy);
+    color: white;
+    border-radius: 4px;
+    padding: 16px;
+    text-align: center;
+  }
+  .fact-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--saffron);
+    display: block;
+  }
+  .fact-label { font-size: 0.75rem; opacity: 0.75; margin-top: 4px; }
+
+  /* FOOTER */
+  footer {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 28px 20px;
+    margin-top: 40px;
+    font-size: 0.8rem;
+    opacity: 0.9;
+  }
+  footer .flag-stripe { margin-bottom: 16px; }
+
+  /* PRINT */
+  @media print {
+    .hero { background: #000080 !important; -webkit-print-color-adjust: exact; }
+    .fighter-card, .movement-item, .book-card, .info-box, .fact-card { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="flag-stripe"><div class="s1"></div><div class="s2"></div><div class="s3"></div></div>
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">Complete Study Notes</div>
+    <h1>India's <span>Independence</span><br>Movement</h1>
+    <p class="hero-sub">1857 – 1947 · Freedom Fighters · Key Events · Books & Ideology</p>
+    <div class="chakra">☸</div>
+  </div>
+</div>
+<div class="flag-stripe"><div class="s1"></div><div class="s2"></div><div class="s3"></div></div>
+
+<div class="container">
+
+  <!-- QUICK FACTS -->
+  <div class="section">
+    <div class="section-label">At a Glance</div>
+    <div class="section-title">Key Numbers to Remember</div>
+    <div class="facts-grid">
+      <div class="fact-card"><span class="fact-number">1857</span><div class="fact-label">First War of Independence</div></div>
+      <div class="fact-card"><span class="fact-number">1885</span><div class="fact-label">INC Founded</div></div>
+      <div class="fact-card"><span class="fact-number">1920</span><div class="fact-label">Non-Cooperation Movement</div></div>
+      <div class="fact-card"><span class="fact-number">1930</span><div class="fact-label">Salt March (Dandi)</div></div>
+      <div class="fact-card"><span class="fact-number">1942</span><div class="fact-label">Quit India Movement</div></div>
+      <div class="fact-card"><span class="fact-number">Aug 15, 1947</span><div class="fact-label">Independence Day</div></div>
+      <div class="fact-card"><span class="fact-number">200 yrs</span><div class="fact-label">British Rule (1757–1947)</div></div>
+      <div class="fact-card"><span class="fact-number">~1M</span><div class="fact-label">Deaths during Partition</div></div>
+    </div>
+  </div>
+
+  <!-- TIMELINE -->
+  <div class="section">
+    <div class="section-label">Chronology</div>
+    <div class="section-title">Timeline of Key Events</div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-year">1757</div>
+        <div class="tl-event">Battle of Plassey</div>
+        <div class="tl-desc">British East India Company defeats Nawab Siraj ud-Daulah; marks beginning of British political control over India. Robert Clive's victory was aided by treachery of Mir Jafar.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1857</div>
+        <div class="tl-event">First War of Independence / Sepoy Mutiny</div>
+        <div class="tl-desc">Triggered by the introduction of Enfield rifle cartridges greased with cow/pig fat. Mangal Pandey fired the first shot. Centres: Delhi, Lucknow, Kanpur, Jhansi. Suppressed by British; last Mughal Emperor Bahadur Shah Zafar exiled to Rangoon. India transferred from Company to Crown rule.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1885</div>
+        <div class="tl-event">Indian National Congress Founded</div>
+        <div class="tl-desc">Founded by A.O. Hume in Bombay. First session presided over by Womesh Chandra Bonnerjee. Initially a platform for educated Indians to petition the British; later became the vehicle of independence.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1905</div>
+        <div class="tl-event">Partition of Bengal & Swadeshi Movement</div>
+        <div class="tl-desc">Lord Curzon divided Bengal on communal lines. Sparked the Swadeshi Movement — boycott of British goods, promotion of Indian products. Led to the rise of Bal Gangadhar Tilak as a mass leader. Partition annulled in 1911.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1906</div>
+        <div class="tl-event">Muslim League Founded</div>
+        <div class="tl-desc">Founded at Dhaka under Aga Khan III. Initially loyalist; later advocated for Muslim interests. Became a vehicle for Pakistan movement under Jinnah from the 1930s onward.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1915</div>
+        <div class="tl-event">Gandhi Returns to India</div>
+        <div class="tl-desc">After 21 years in South Africa where he developed Satyagraha, Mohandas Gandhi returns. His mentor Gopal Krishna Gokhale advises him to travel India for a year before entering politics.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1919</div>
+        <div class="tl-event">Jallianwala Bagh Massacre</div>
+        <div class="tl-desc">April 13. General Reginald Dyer ordered troops to fire on a peaceful gathering in Amritsar. ~379–1000+ killed (estimates vary). Passed the Rowlatt Act (Black Act) this same year — no appeal, no lawyer, imprisonment without trial. This event radicalized Indian opinion, including Rabindranath Tagore who renounced his knighthood.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1920–22</div>
+        <div class="tl-event">Non-Cooperation Movement</div>
+        <div class="tl-desc">Gandhi's first mass movement. Boycott of British institutions, schools, courts, councils. Millions participated. Suspended after Chauri Chaura incident (Feb 1922) where protesters killed 22 policemen. Gandhi's famous "Himalayan blunder" statement followed.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1929</div>
+        <div class="tl-event">Lahore Session — Purna Swaraj</div>
+        <div class="tl-desc">INC under Jawaharlal Nehru passed the Purna Swaraj (Complete Independence) resolution. January 26 declared "Independence Day" — later became Republic Day. This date chosen for Republic Day in 1950.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1930</div>
+        <div class="tl-event">Dandi Salt March (Civil Disobedience Movement)</div>
+        <div class="tl-desc">March 12 – April 6. Gandhi marched 388 km from Sabarmati Ashram to Dandi to make salt, defying the Salt Law. Over 80,000 arrested. First Round Table Conference held in London without Congress.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1931</div>
+        <div class="tl-event">Bhagat Singh Executed / Gandhi-Irwin Pact</div>
+        <div class="tl-desc">Bhagat Singh, Sukhdev, and Rajguru hanged on March 23 for the killing of British officer J.P. Saunders. Gandhi-Irwin Pact signed — Gandhi suspends Civil Disobedience, attends Round Table Conference.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1935</div>
+        <div class="tl-event">Government of India Act</div>
+        <div class="tl-desc">Introduced provincial autonomy, bicameral legislature at Centre. Separate electorates retained. Congress won 8 of 11 provinces in 1937 elections. Jinnah's Muslim League performed poorly — deepened his mistrust.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1940</div>
+        <div class="tl-event">Lahore Resolution (Pakistan Resolution)</div>
+        <div class="tl-desc">Muslim League passed resolution demanding independent Muslim states in the north-west and east of India. Word "Pakistan" coined by Choudhry Rahmat Ali in 1933. Two-Nation Theory became formal policy.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1942</div>
+        <div class="tl-event">Quit India Movement</div>
+        <div class="tl-desc">August 8. Gandhi gives "Do or Die" call at Gowalia Tank, Bombay. Entire Congress leadership arrested within 24 hours. Underground movement led by Aruna Asaf Ali, Jayaprakash Narayan. Brutal British suppression — 100,000 arrested, 1,000+ killed.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1943–46</div>
+        <div class="tl-event">Subhas Chandra Bose & Indian National Army (INA)</div>
+        <div class="tl-desc">Bose escapes house arrest, reaches Germany then Japan. Forms INA (Azad Hind Fauj) with 85,000 soldiers. "Dilli Chalo" slogan. INA reaches Imphal-Kohima but fails with Japanese defeat. INA trials (1945) became a rallying point for Indian nationalism.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">1946</div>
+        <div class="tl-event">Naval Mutiny & Cabinet Mission</div>
+        <div class="tl-desc">Royal Indian Navy Mutiny in Bombay. Cabinet Mission Plan proposed a federated India — rejected ultimately by both Congress and League. Jinnah calls for "Direct Action Day" (Aug 16, 1946) — Great Calcutta Killings follow.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">June 3, 1947</div>
+        <div class="tl-event">Mountbatten Plan (Partition Plan)</div>
+        <div class="tl-desc">Lord Mountbatten announces plan to divide British India into two dominions — India and Pakistan. Punjab and Bengal to be partitioned. Boundary Commission under Sir Cyril Radcliffe.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">Aug 14–15, 1947</div>
+        <div class="tl-event">Independence &amp; Partition</div>
+        <div class="tl-desc">Pakistan independence August 14. India's independence August 15. Nehru's "Tryst with Destiny" speech at midnight. Radcliffe Line announced August 17. Partition violence kills ~500,000–2,000,000. ~15 million displaced in largest mass migration in history.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAJOR MOVEMENTS -->
+  <div class="section">
+    <div class="section-label">Mass Movements</div>
+    <div class="section-title">Key Freedom Movements — Detailed Notes</div>
+    <div class="movements-list">
+      <div class="movement-item">
+        <div><div class="movement-year">1905</div></div>
+        <div>
+          <div class="movement-name">Swadeshi Movement</div>
+          <div class="movement-desc">Response to Partition of Bengal. Promoted use of Indian-made goods (swadeshi) and boycott of British goods. Leaders: Tilak, Lala Lajpat Rai, Bipin Chandra Pal ("Lal-Bal-Pal"). Introduced mass participation into nationalism — songs, poetry, drama used as tools. First time the word "Vande Mataram" became a battle cry.</div>
+          <div class="movement-impact">↑ Gave nationalism a mass character for the first time</div>
+        </div>
+      </div>
+      <div class="movement-item">
+        <div><div class="movement-year">1920</div></div>
+        <div>
+          <div class="movement-name">Non-Cooperation Movement</div>
+          <div class="movement-desc">Gandhi's first nationwide civil movement. Surrender of titles, boycott of elections, law courts, schools, foreign cloth. Parallel institutions set up. Khilafat Movement (Muslim protest against British treatment of Ottoman Caliphate) merged with NCM — gave it a Hindu-Muslim united character. Suspended Feb 1922 after Chauri Chaura violence (UP) where mob burned police station killing 22 officers.</div>
+          <div class="movement-impact">↑ Transformed INC from elite body to mass movement; 200,000+ members</div>
+        </div>
+      </div>
+      <div class="movement-item">
+        <div><div class="movement-year">1930</div></div>
+        <div>
+          <div class="movement-name">Civil Disobedience / Salt Satyagraha</div>
+          <div class="movement-desc">Salt as symbol — accessible to all Indians, taxed heavily by British. 241 miles, 24 days march. On arrival at Dandi, Gandhi picked up salt from the seashore — symbolic defiance of Empire. Led to mass arrests. Women participated in large numbers for first time. "Simon Go Back" movement concurrent (1928). Round Table Conferences I, II, III (1930–32) — Congress only participated in second.</div>
+          <div class="movement-impact">↑ Attracted international attention; demonstrated power of non-violent resistance</div>
+        </div>
+      </div>
+      <div class="movement-item">
+        <div><div class="movement-year">1942</div></div>
+        <div>
+          <div class="movement-name">Quit India Movement (August Kranti)</div>
+          <div class="movement-desc">"Do or Die" — Gandhi's most radical demand. Entire Congress leadership (Gandhi, Nehru, Patel, Azad) arrested immediately. Underground resistance: Aruna Asaf Ali hoisted the Congress flag at Gowalia Tank. Ram Manohar Lohia, Jayaprakash Narayan led underground. Parallel governments set up in Satara (Maharashtra), Ballia (UP), Tamluk (Bengal). Failure in immediate terms but proved India was ungovernable.</div>
+          <div class="movement-impact">↑ Convinced British that holding India was no longer viable post-WWII</div>
+        </div>
+      </div>
+      <div class="movement-item">
+        <div><div class="movement-year">1943</div></div>
+        <div>
+          <div class="movement-name">Azad Hind / INA Campaign</div>
+          <div class="movement-desc">Subhas Chandra Bose's armed resistance. INA composed largely of Indian POWs captured by Japan. Women's regiment: Rani of Jhansi Regiment led by Captain Lakshmi Sahgal. Reached Moirang in Manipur — raised INA flag on Indian soil (April 14, 1944). Failed militarily but INA trials in Red Fort (1945–46) became massive rallying point. Accused defended by Jawaharlal Nehru (as lawyer).</div>
+          <div class="movement-impact">↑ Royal Indian Navy mutiny inspired by INA spirit; shook British confidence in Indian armed forces</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FREEDOM FIGHTERS -->
+  <div class="section">
+    <div class="section-label">Biographies</div>
+    <div class="section-title">Freedom Fighters — Key Notes &amp; Achievements</div>
+    <div class="fighters-grid">
+
+      <div class="fighter-card">
+        <div class="card-header">
+          <div class="fighter-name">Mahatma Gandhi</div>
+          <div class="fighter-title">Father of the Nation</div>
+          <div class="fighter-dates">1869 – 1948</div>
+        </div>
+        <div class="card-body">
+          <div class="card-section-title">Background</div>
+          <p>Born Porbandar, Gujarat. Studied law in London. 1893–1915: South Africa — developed Satyagraha (truth-force) against racial discrimination. Champaran (1917) & Kheda (1918) Satyagrahas were his first experiments in India.</p>
+          <div class="card-section-title">Key Achievements</div>
+          <ul>
+            <li>Led Non-Cooperation (1920), Civil Disobedience (1930), Quit India (1942)</li>
+            <li>Salt March — symbol of nonviolent resistance worldwide</li>
+            <li>Transformed INC into a mass organization</li>
+            <li>Championed Harijan (untouchable) upliftment</li>
+            <li>Concept of Gram Swaraj (village self-rule)</li>
+          </ul>
+          <div class="card-section-title">Philosophy &amp; Biases</div>
+          <div class="quote-block">"Be the change you wish to see in the world."</div>
+          <div class="tag-row">
+            <span class="tag tag-saffron">Ahimsa</span>
+            <span class="tag tag-green">Satyagraha</span>
+            <span class="tag tag-navy">Village Economy</span>
+            <span class="tag tag-red">Anti-industrialism</span>
+          </div>
+          <div class="card-section-title">Books / Writings</div>
+          <ul>
+            <li><em>Hind Swaraj</em> (1909) — critique of modern civilization</li>
+            <li><em>The Story of My Experiments with Truth</em> (autobiography)</li>
+            <li><em>Satyagraha in South Africa</em></li>
+          </ul>
+          <div class="card-section-title">Controversies / Criticisms</div>
+          <ul>
+            <li>Suspension of NCM after Chauri Chaura — criticized as "Himalayan blunder"</li>
+            <li>Failed to save Bhagat Singh from execution (according to critics)</li>
+            <li>Views on caste (Varna) evolved but remained inconsistent</li>
+            <li>Opposition to industrialization seen as backward-looking by Nehru</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="fighter-card">
+        <div class="card-header navy-border">
+          <div class="fighter-name">Jawaharlal Nehru</div>
+          <div class="fighter-title">First Prime Minister of India</div>
+          <div class="fighter-dates">1889 – 1964</div>
+        </div>
+        <div class="card-body">
+          <div class="card-section-title">Background</div>
+          <p>Born Allahabad, UP. Educated at Harrow and Cambridge. Called to the bar from Inner Temple. Joined Gandhi's movement 1919 after Jallianwala Bagh. President of INC multiple times. Imprisoned 9 times totaling ~9 years.</p>
+          <div class="card-section-title">Key Achievements</div>
+          <ul>
+            <li>Passed Purna Swaraj resolution at Lahore (1929)</li>
+            <li>"Tryst with Destiny" speech — Aug 15, 1947 midnight</li>
+            <li>Architect of India's non-aligned foreign policy</li>
+            <li>Led India's industrialization (IITs, ISRO foundations, Bhakra Nangal)</li>
+          </ul>
+          <div class="card-section-title">Philosophy</div>
+          <div class="quote-block">"A moment comes, which comes but rarely in history, when we step out from the old to the new..."</div>
+          <div class="tag-row">
+            <span class="tag tag-navy">Secularism</span>
+            <span class="tag tag-green">Socialism</span>
+            <span class="tag tag-navy">Non-Alignment</span>
+            <span class="tag tag-saffron">Democratic Planning</span>
+          </div>
+          <div class="card-section-title">Books</div>
+          <ul>
+            <li><em>The Discovery of India</em> (written in Ahmednagar Fort prison)</li>
+            <li><em>Glimpses of World History</em> (letters to daughter Indira from prison)</li>
+            <li><em>An Autobiography</em></li>
+          </ul>
+          <div class="card-section-title">Controversies</div>
+          <ul>
+            <li>Accepted Partition plan — criticized by some as premature</li>
+            <li>Disagreed with Gandhi on industrialization</li>
+            <li>Kashmir accession handled directly — criticized by Patel</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="fighter-card">
+        <div class="card-header green-border">
+          <div class="fighter-name">Subhas Chandra Bose</div>
+          <div class="fighter-title">Netaji — "Give me blood, I'll give you freedom"</div>
+          <div class="fighter-dates">1897 – 1945 (disputed)</div>
+        </div>
+        <div class="card-body">
+          <div class="card-section-title">Background</div>
+          <p>Born Cuttack, Odisha. Ranked 4th in ICS exam but resigned to join the independence movement. Twice elected INC President (1938, 1939). Resigned after conflict with Gandhi. Escaped house arrest 1941; went to Germany, then Japan.</p>
+          <div class="card-section-title">Key Achievements</div>
+          <ul>
+            <li>Founded Azad Hind Government (1943) — recognized by 9 countries</li>
+            <li>Led Indian National Army (INA) — 85,000 troops</li>
+            <li>Rani of Jhansi Regiment — first all-women combat unit in Asia</li>
+            <li>"Jai Hind" slogan coined by him</li>
+            <li>INA reached Manipur — raised flag on Indian soil</li>
+          </ul>
+          <div class="card-section-title">Ideology</div>
+          <div class="tag-row">
+            <span class="tag tag-red">Revolutionary Nationalism</span>
+            <span class="tag tag-navy">Armed Resistance</span>
+            <span class="tag tag-green">Synthesis of Left-Right</span>
+          </div>
+          <div class="card-section-title">Books</div>
+          <ul>
+            <li><em>The Indian Struggle</em> (1920–1934) — banned by British</li>
+            <li><em>An Indian Pilgrim</em> (autobiography, unfinished)</li>
+          </ul>
+          <div class="card-section-title">Death Mystery</div>
+          <p style="font-size:0.8rem;color:#c0392b;">Official: died in plane crash in Taipei, Aug 18, 1945. Multiple inquiries (Khosla, Shah Nawaz, Mukherjee Commission) reached conflicting conclusions. Mukherjee Commission (2005) said crash may not have occurred. Mystery unresolved.</p>
+        </div>
+      </div>
+
+      <div class="fighter-card">
+        <div class="card-header gold-border">
+          <div class="fighter-name">Bal Gangadhar Tilak</div>
+          <div class="fighter-title">Lokmanya — "Swaraj is my birthright"</div>
+          <div class="fighter-dates">1856 – 1920</div>
+        </div>
+        <div class="card-body">
+          <div class="card-section-title">Background</div>
+          <p>Born Ratnagiri, Maharashtra. Mathematician, astronomer, social reformer. Founded Deccan Education Society. Launched newspapers: <em>Kesari</em> (Marathi) and <em>Mahratta</em> (English). First mass leader of the independence movement — before Gandhi.</p>
+          <div class="card-section-title">Key Achievements</div>
+          <ul>
+            <li>Popularized Ganesh Chaturthi & Shivaji Jayanti as nationalist festivals</li>
+            <li>Led Swadeshi agitation 1905–08</li>
+            <li>Sentenced 18 months imprisonment by British — became a hero</li>
+            <li>Home Rule League co-founded (1916) with Annie Besant</li>
+            <li>Lucknow Pact (1916) — brokered Hindu-Muslim unity</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag tag-saffron">Extremist/Garam Dal</span>
+            <span class="tag tag-navy">Hindu Nationalism</span>
+            <span class="tag tag-green">Mass Mobilization</span>
+          </div>
+          <div class="card-section-title">Books</div>
+          <ul>
+            <li><em>The Arctic Home in the Vedas</em> — Vedic origins theory</li>
+            <li><em>Gita Rahasya</em> — written in Mandalay prison</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="fighter-card">
+        <div class="card-header">
+          <div class="fighter-name">Sardar Vallabhbhai Patel</div>
+          <div class="fighter-title">Iron Man of India</div>
+          <div class="fighter-dates">1875 – 1950</div>
+        </div>
+        <div class="card-body">
+          <div class="card-section-title">Background</div>
+          <p>Born Nadiad, Gujarat. Self-made lawyer. Joined Gandhi's movement after reading about Champaran Satyagraha. Led Kheda Satyagraha (1918) and Bardoli Satyagraha (1928) — where he earned the title "Sardar." First Deputy PM and Home Minister of India.</p>
+          <div class="card-section-title">Key Achievements</div>
+          <ul>
+            <li>Integrated 562 princely states into India — "Political Integration"</li>
+            <li>Hyderabad, Junagadh, Kashmir — brought into India through statecraft + force</li>
+            <li>Built Indian Administrative and Police Services framework</li>
+            <li>Organized Congress election campaigns — 1937 &amp; 1945</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag tag-navy">Pragmatism</span>
+            <span class="tag tag-green">Federalism</span>
+            <span class="tag tag-saffron">Strong Centre</span>
+          </div>
+          <div class="card-section-title">Biases / Views</div>
+          <ul>
+            <li>Skeptical of Nehru's socialism — preferred private enterprise</li>
+            <li>Suspicious of Pakistan; opposed partition but pragmatically accepted it</li>
+            <li>Supported banning RSS after Gandhi assassination</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="fighter-card">
+        <div class="card-header green-border">
+          <div class="fighter-name">Bhagat Singh</div>
+          <div class="fighter-title">Shaheed-e-Azam — "Inquilab Zindabad!"</div>
+          <div class="fighter-dates">1907 – 1931 (age 23)</div>
+        </div>
+        <div class="card-body">
+          <div class="card-section-title">Background</div>
+          <p>Born Lyallpur (now Faisalabad, Pakistan). Came from a family of activists. Witnessed Jallianwala Bagh as a child. Joined Naujawan Bharat Sabha and Hindustan Republican Association (renamed HSRA). Influenced by European socialist and anarchist thought.</p>
+          <div class="card-section-title">Key Acts</div>
+          <ul>
+            <li>Killed British officer J.P. Saunders (1928) to avenge Lala Lajpat Rai's death</li>
+            <li>Bombed Central Legislative Assembly (1929) with B.K. Dutt — "to make the deaf hear" — surrendered to court</li>
+            <li>Led hunger strike in prison for 116 days for equal treatment of political prisoners</li>
+            <li>Hanged March 23, 1931 with Rajguru &amp; Sukhdev</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag tag-red">Revolutionary</span>
+            <span class="tag tag-navy">Marxist-Atheist</span>
+            <span class="tag tag-green">Anti-Imperialism</span>
+          </div>
+          <div class="card-section-title">Writings</div>
+          <ul>
+            <li><em>Why I am an Atheist</em> — famous prison essay</li>
+            <li><em>The Jail Notebook</em> — quotes from Marx, Lenin, Trotsky</li>
+            <li>Letter to Young Political Workers — last letter before execution</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="fighter-card">
+        <div class="card-header navy-border">
+          <div class="fighter-name">B.R. Ambedkar</div>
+          <div class="fighter-title">Father of Indian Constitution</div>
+          <div class="fighter-dates">1891 – 1956</div>
+        </div>
+        <div class="card-body">
+          <div class="card-section-title">Background</div>
+          <p>Born Mhow, MP (Dalit family — Mahar caste). First Dalit to earn overseas doctorate (Columbia & LSE). Faced severe caste discrimination throughout life. Founded Bahishkrit Hitakarini Sabha. First Law Minister of India. Converted to Buddhism with 600,000 followers (1956).</p>
+          <div class="card-section-title">Key Achievements</div>
+          <ul>
+            <li>Chief Architect of Indian Constitution (1949)</li>
+            <li>Led Mahad Satyagraha (1927) — right to use public water</li>
+            <li>Burned Manusmriti publicly (Dec 25, 1927)</li>
+            <li>Poona Pact (1932) with Gandhi — reserved seats for Dalits within joint electorates</li>
+            <li>Founded Scheduled Castes Federation, Republican Party</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag tag-navy">Social Justice</span>
+            <span class="tag tag-green">Anti-Caste</span>
+            <span class="tag tag-saffron">Constitutional Democracy</span>
+          </div>
+          <div class="card-section-title">Key Books</div>
+          <ul>
+            <li><em>Annihilation of Caste</em> (1936) — prepared speech Gandhi opposed</li>
+            <li><em>The Problem of the Rupee</em> (economics thesis)</li>
+            <li><em>Who Were the Shudras?</em></li>
+            <li><em>Pakistan or the Partition of India</em></li>
+            <li><em>The Buddha and His Dhamma</em></li>
+          </ul>
+          <div class="card-section-title">Views on Gandhi / Congress</div>
+          <p style="font-size:0.82rem;color:#6b5c3e;">Ambedkar viewed Congress as upper-caste dominated. Clashed with Gandhi on separate electorates for Dalits. Described Gandhi's fast against Communal Award as "political blackmail." Said Congress represented Hindu interests.</p>
+        </div>
+      </div>
+
+      <div class="fighter-card">
+        <div class="card-header gold-border">
+          <div class="fighter-name">Muhammad Ali Jinnah</div>
+          <div class="fighter-title">Quaid-e-Azam — Founder of Pakistan</div>
+          <div class="fighter-dates">1876 – 1948</div>
+        </div>
+        <div class="card-body">
+          <div class="card-section-title">Background</div>
+          <p>Born Karachi. Lincoln's Inn, London. Initially called "Ambassador of Hindu-Muslim Unity" — brokered Lucknow Pact 1916. Left Congress in 1920 over Gandhi's methods (non-cooperation). Returned from England 1934 to lead Muslim League.</p>
+          <div class="card-section-title">Key Positions</div>
+          <ul>
+            <li>Championed Two-Nation Theory — Hindus &amp; Muslims are two separate nations</li>
+            <li>Lahore Resolution 1940 — demand for Pakistan</li>
+            <li>Direct Action Day 1946 — led to Great Calcutta Killings</li>
+            <li>Became first Governor-General of Pakistan (1947)</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag tag-navy">Two-Nation Theory</span>
+            <span class="tag tag-saffron">Muslim Identity</span>
+            <span class="tag tag-red">Constitutional Nationalism</span>
+          </div>
+          <div class="card-section-title">Controversies</div>
+          <ul>
+            <li>Was he a liberal secularist who became communal due to Congress's exclusion of Muslims?</li>
+            <li>His Aug 11, 1947 speech to Pakistan constituent assembly stressed secular state — contradicts two-nation theory</li>
+            <li>Stanley Wolpert's biography (Jinnah of Pakistan) presents him as a complex, tortured figure</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="fighter-card">
+        <div class="card-header">
+          <div class="fighter-name">Lala Lajpat Rai</div>
+          <div class="fighter-title">Punjab Kesari — Lion of Punjab</div>
+          <div class="fighter-dates">1865 – 1928</div>
+        </div>
+        <div class="card-body">
+          <div class="card-section-title">Background</div>
+          <p>Born Firozpur, Punjab. Lawyer and Arya Samajist. Part of Lal-Bal-Pal trio (Extremist faction). Deported to Burma (1907) — sparked massive protests. Led Simon Commission protest (1928) — lathicharged, died of injuries.</p>
+          <div class="card-section-title">Key Contributions</div>
+          <ul>
+            <li>Founded Punjab National Bank</li>
+            <li>Wrote extensively on Indian poverty and British exploitation</li>
+            <li>Worked for victims of plague and famine</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag tag-saffron">Hindu Nationalism</span>
+            <span class="tag tag-green">Arya Samaj</span>
+          </div>
+          <div class="card-section-title">Books</div>
+          <ul>
+            <li><em>Unhappy India</em> — response to Katherine Mayo's <em>Mother India</em></li>
+            <li><em>Young India</em></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="fighter-card">
+        <div class="card-header green-border">
+          <div class="fighter-name">Sarojini Naidu</div>
+          <div class="fighter-title">Nightingale of India</div>
+          <div class="fighter-dates">1879 – 1949</div>
+        </div>
+        <div class="card-body">
+          <div class="card-section-title">Background</div>
+          <p>Born Hyderabad. Studied at King's College London &amp; Girton College Cambridge. First woman President of Indian National Congress (1925). First woman Governor of an Indian state (UP, 1947). Participated in Salt March and Quit India.</p>
+          <div class="card-section-title">Key Achievements</div>
+          <ul>
+            <li>Led Dharasana Salt Works raid (1930) — non-violently faced police beatings</li>
+            <li>Represented India's cause internationally</li>
+            <li>Prominent poet — Urdu and English</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag tag-navy">Feminist</span>
+            <span class="tag tag-saffron">Poet-Activist</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="fighter-card">
+        <div class="card-header navy-border">
+          <div class="fighter-name">Maulana Abul Kalam Azad</div>
+          <div class="fighter-title">First Education Minister of India</div>
+          <div class="fighter-dates">1888 – 1958</div>
+        </div>
+        <div class="card-body">
+          <div class="card-section-title">Background</div>
+          <p>Born Mecca. Youngest Congress President ever (35, in 1923). Islamic scholar, Urdu journalist. Founded <em>Al-Hilal</em> newspaper. Opposed partition strongly — believed in composite Indian nationalism. Wrote from prison: <em>Ghubar-e-Khatir</em>.</p>
+          <div class="card-section-title">Key Contributions</div>
+          <ul>
+            <li>Represented secular Muslim voice within Congress</li>
+            <li>Strongly opposed creation of Pakistan — prophetically warned about consequences</li>
+            <li>As Education Minister: established IITs, UGC, Sangeet Natak Akademi</li>
+          </ul>
+          <div class="card-section-title">Books</div>
+          <ul>
+            <li><em>India Wins Freedom</em> — memoir (controversial — portions released 30 years after death as requested)</li>
+            <li><em>Tarjuman al-Quran</em> — Quran commentary</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag tag-navy">Composite Nationalism</span>
+            <span class="tag tag-green">Islamic Scholarship</span>
+            <span class="tag tag-saffron">Anti-Partition</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="fighter-card">
+        <div class="card-header gold-border">
+          <div class="fighter-name">Rabindranath Tagore</div>
+          <div class="fighter-title">Gurudev — First Asian Nobel Laureate</div>
+          <div class="fighter-dates">1861 – 1941</div>
+        </div>
+        <div class="card-body">
+          <div class="card-section-title">Background</div>
+          <p>Born Calcutta. Nobel Prize in Literature 1913 (<em>Gitanjali</em>). Wrote India's national anthem "Jana Gana Mana." Also wrote Bangladesh's national anthem "Amar Sonar Bangla." Renounced knighthood after Jallianwala Bagh (1919).</p>
+          <div class="card-section-title">Key Contributions</div>
+          <ul>
+            <li>Shaped cultural nationalism — Visva-Bharati University (Shantiniketan)</li>
+            <li>Critiqued narrow nationalism — warned against nation-worship</li>
+            <li>Supported Swadeshi movement but cautioned against hatred</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag tag-navy">Humanism</span>
+            <span class="tag tag-green">Universalism</span>
+            <span class="tag tag-saffron">Cultural Nationalism</span>
+          </div>
+          <div class="card-section-title">Debate with Gandhi</div>
+          <p style="font-size:0.82rem;color:#6b5c3e;">Tagore debated Gandhi on nationalism, non-cooperation, burning of cloth. Tagore worried that mass non-cooperation without intellectual freedom could become oppressive. Called Gandhi "Mahatma" but disagreed on methods.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CAUSES AND PARTITION -->
+  <div class="section">
+    <div class="section-label">Analysis</div>
+    <div class="section-title">Causes of Independence &amp; Partition</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>🇮🇳 Why Britain Left India</h3>
+        <ul>
+          <li><strong>WWII exhaustion:</strong> Britain economically devastated — could no longer maintain empire</li>
+          <li><strong>Labour victory (1945):</strong> Attlee's government more sympathetic to Indian independence</li>
+          <li><strong>INA effect:</strong> Indian armed forces no longer reliable — mutinies</li>
+          <li><strong>Naval Mutiny 1946:</strong> 78 ships, 20,000 sailors revolted</li>
+          <li><strong>International pressure:</strong> USA pressured decolonization</li>
+          <li><strong>Mass ungovernability:</strong> Post-Quit India, sustaining control was too costly</li>
+          <li><strong>Congress-League deadlock:</strong> Cabinet Mission Plan failed</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>✂️ Why Partition Happened</h3>
+        <ul>
+          <li><strong>Two-Nation Theory:</strong> Jinnah's position — Muslims are a separate nation</li>
+          <li><strong>Congress-League mistrust:</strong> 1937 elections — League performed poorly; Congress refused coalition</li>
+          <li><strong>Communal riots:</strong> Direct Action Day 1946 — Great Calcutta Killings; Noakhali riots</li>
+          <li><strong>British divide and rule:</strong> Communal Award, separate electorates (1909 Morley-Minto)</li>
+          <li><strong>Congress acceptance:</strong> Patel and Nehru (reluctantly) accepted partition for early transfer</li>
+          <li><strong>Mountbatten's haste:</strong> Advanced date from June 1948 to Aug 1947 — inadequate planning</li>
+          <li><strong>Radcliffe's border:</strong> Drawn in 5 weeks by someone who'd never been to India</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- IDEOLOGICAL SPECTRUM -->
+  <div class="section">
+    <div class="section-label">Ideology</div>
+    <div class="section-title">Schools of Thought in Independence Movement</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>🕊️ Moderates (Naram Dal) — pre-1905</h3>
+        <ul>
+          <li>Dadabhai Naoroji, Gopal Krishna Gokhale, Surendranath Banerjee</li>
+          <li>Believed in petitions, constitutional means, working within British system</li>
+          <li>Exposed "Drain of Wealth" theory — Naoroji's <em>Poverty and Un-British Rule</em></li>
+          <li>Goal: Self-governance within British Empire (Dominion Status)</li>
+          <li>Criticized by Tilak: "political mendicants"</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🔥 Extremists (Garam Dal) — 1905+</h3>
+        <ul>
+          <li>Tilak, Lajpat Rai, Bipin Chandra Pal</li>
+          <li>Swaraj is a birthright, not a gift</li>
+          <li>Mass agitation, passive resistance, Swadeshi, boycott</li>
+          <li>Used religious/cultural symbols for mass mobilization</li>
+          <li>Surat Split 1907 — formal division of Congress</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>⚔️ Revolutionary Nationalists</h3>
+        <ul>
+          <li>Bhagat Singh, Chandrashekhar Azad, Surya Sen</li>
+          <li>Armed overthrow of British rule</li>
+          <li>Bhagat Singh: socialist-atheist — distinguished from mere terrorists</li>
+          <li>Chittagong Armory Raid (1930) — Surya Sen ("Masterda")</li>
+          <li>Killed or imprisoned — but inspired generations</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>☮️ Gandhian / Satyagraha School</h3>
+        <ul>
+          <li>Nonviolence (ahimsa) as both means and end</li>
+          <li>Truth-force (Satyagraha) — resist evil without hatred</li>
+          <li>Mass civil disobedience, economic boycott</li>
+          <li>Constructive programme: spinning khadi, village upliftment, Hindu-Muslim unity</li>
+          <li>Opposed both capitalism and communism — Trusteeship theory</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- KEY BOOKS -->
+  <div class="section">
+    <div class="section-label">Bibliography</div>
+    <div class="section-title">Essential Books on India's Independence</div>
+    <div class="books-grid">
+      <div class="book-card">
+        <div class="book-title">The Discovery of India</div>
+        <div class="book-author">Jawaharlal Nehru · 1946</div>
+        <div class="book-desc">Written in Ahmednagar Fort prison. A sweeping survey of Indian history and civilization. Nehru's vision of India as a synthesis of diverse traditions. Basis of his secular nationalist ideology.</div>
+      </div>
+      <div class="book-card" style="border-left-color: var(--saffron);">
+        <div class="book-title">Hind Swaraj</div>
+        <div class="book-author">M.K. Gandhi · 1909</div>
+        <div class="book-desc">Written on a ship returning from London. Gandhi's foundational critique of modern civilization, industrialism, and Western education. Argues that India should not merely expel the British but reject modernity itself. Controversial within Congress.</div>
+      </div>
+      <div class="book-card" style="border-left-color: var(--green);">
+        <div class="book-title">Annihilation of Caste</div>
+        <div class="book-author">B.R. Ambedkar · 1936</div>
+        <div class="book-desc">Originally a prepared speech — cancelled when caste Hindu organizers saw the content. Published independently. Radical critique of the caste system as rooted in Hindu scriptures. Calls for destruction of caste and shastric authority. Gandhi's rejoinder and Ambedkar's reply are both essential reading.</div>
+      </div>
+      <div class="book-card" style="border-left-color: var(--accent-gold);">
+        <div class="book-title">India Wins Freedom</div>
+        <div class="book-author">Maulana Abul Kalam Azad · 1958/1988</div>
+        <div class="book-desc">30 pages withheld until 1988 per Azad's instructions. Reveals his deep criticism of Nehru and Patel for accepting partition, and Jinnah for his intransigence. Controversial primary source on the transfer of power.</div>
+      </div>
+      <div class="book-card">
+        <div class="book-title">Freedom at Midnight</div>
+        <div class="book-author">Larry Collins & Dominique Lapierre · 1975</div>
+        <div class="book-desc">Dramatic narrative account of the last year of British India. Based on interviews with Mountbatten. Vivid portrayal of partition violence. Criticized for pro-Mountbatten bias and dramatic liberties.</div>
+      </div>
+      <div class="book-card" style="border-left-color: var(--saffron);">
+        <div class="book-title">The Last Mughal</div>
+        <div class="book-author">William Dalrymple · 2006</div>
+        <div class="book-desc">Account of the 1857 uprising through the eyes of Bahadur Shah Zafar. Uses Urdu and Persian archives from National Archives of India. Challenges the "Sepoy Mutiny" framing — argues it was a genuine popular uprising.</div>
+      </div>
+      <div class="book-card" style="border-left-color: var(--green);">
+        <div class="book-title">Poverty and Un-British Rule in India</div>
+        <div class="book-author">Dadabhai Naoroji · 1901</div>
+        <div class="book-desc">Foundational text of Indian economic nationalism. First systematic analysis of the "Drain of Wealth" — how British policies impoverished India. Quantified the annual drain. Influenced all subsequent anti-colonial economics.</div>
+      </div>
+      <div class="book-card" style="border-left-color: var(--navy);">
+        <div class="book-title">The Indian Struggle</div>
+        <div class="book-author">Subhas Chandra Bose · 1935</div>
+        <div class="book-desc">Bose's account of the Indian independence movement 1920–1934. Banned by British. Critiques Gandhi's leadership and the Congress's failure to achieve swaraj. Advocates synthesis of fascism and communism for India — a view he later revised.</div>
+      </div>
+      <div class="book-card">
+        <div class="book-title">Transfer of Power (12 Vols.)</div>
+        <div class="book-author">Nicholas Mansergh (ed.) · 1970–83</div>
+        <div class="book-desc">Official collection of British government documents 1942–47. Primary source for serious researchers. Reveals negotiation details, Mountbatten's role, partition decision-making at the highest levels.</div>
+      </div>
+      <div class="book-card" style="border-left-color: var(--accent-gold);">
+        <div class="book-title">Midnight's Furies</div>
+        <div class="book-author">Nisid Hajari · 2015</div>
+        <div class="book-desc">Focuses on the violence of partition. Argues that Nehru and Jinnah bear significant personal responsibility for the bloodbath. Based on previously unused Pakistani and British archives.</div>
+      </div>
+      <div class="book-card" style="border-left-color: var(--green);">
+        <div class="book-title">Why I am an Atheist</div>
+        <div class="book-author">Bhagat Singh · 1931</div>
+        <div class="book-desc">Essay written in prison responding to accusations of atheism. Philosophical defence of rational atheism. Argues that belief in God arose from ego and fear. One of the most powerful pieces of prison literature from the independence era.</div>
+      </div>
+      <div class="book-card">
+        <div class="book-title">Gitanjali</div>
+        <div class="book-author">Rabindranath Tagore · 1910</div>
+        <div class="book-desc">Song offerings — spiritual poetry that won Nobel Prize 1913. Not directly political but shaped cultural identity of Bengal and India. "Where the mind is without fear" — Poem 35 — became a nationalist text.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXAM QUICK REFERENCE -->
+  <div class="section">
+    <div class="section-label">Quick Reference</div>
+    <div class="section-title">Associations to Remember</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>🔑 Person → Event / Slogan</h3>
+        <ul>
+          <li><strong>Gandhi</strong> → "Do or Die" / "Swaraj in one year"</li>
+          <li><strong>Bhagat Singh</strong> → "Inquilab Zindabad!"</li>
+          <li><strong>Bose</strong> → "Jai Hind" / "Give me blood..."</li>
+          <li><strong>Tilak</strong> → "Swaraj is my birthright..."</li>
+          <li><strong>Nehru</strong> → "Tryst with Destiny"</li>
+          <li><strong>Naoroji</strong> → "Drain of Wealth" theory</li>
+          <li><strong>Chandrashekhar Azad</strong> → "I will never be arrested alive"</li>
+          <li><strong>Aruna Asaf Ali</strong> → Gowalia Tank flag, 1942</li>
+          <li><strong>Mangal Pandey</strong> → First shot, 1857 revolt</li>
+          <li><strong>Rani Lakshmibai</strong> → Jhansi, 1857</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>📋 Acts &amp; Laws to Remember</h3>
+        <ul>
+          <li><strong>1858</strong> — Government of India Act: Crown replaces Company</li>
+          <li><strong>1878</strong> — Vernacular Press Act: suppressed Indian language press</li>
+          <li><strong>1905</strong> — Partition of Bengal: triggered Swadeshi</li>
+          <li><strong>1909</strong> — Morley-Minto Reforms: separate Muslim electorate</li>
+          <li><strong>1919</strong> — Rowlatt Act ("Black Act"): no trial, no appeal</li>
+          <li><strong>1919</strong> — Montague-Chelmsford Reforms: dyarchy in provinces</li>
+          <li><strong>1935</strong> — Government of India Act: provincial autonomy</li>
+          <li><strong>1947</strong> — Indian Independence Act: partition &amp; independence</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🗺️ Viceroys to Remember</h3>
+        <ul>
+          <li><strong>Dalhousie</strong> (1848–56) — Doctrine of Lapse; railways</li>
+          <li><strong>Canning</strong> (1858–62) — First Viceroy after 1857</li>
+          <li><strong>Curzon</strong> (1899–1905) — Partition of Bengal</li>
+          <li><strong>Chelmsford</strong> (1916–21) — Rowlatt Act; Jallianwala</li>
+          <li><strong>Irwin</strong> (1926–31) — Gandhi-Irwin Pact</li>
+          <li><strong>Linlithgow</strong> (1936–44) — WWII; Quit India suppression</li>
+          <li><strong>Wavell</strong> (1943–47) — Cabinet Mission</li>
+          <li><strong>Mountbatten</strong> (1947) — Last Viceroy; Partition Plan</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🏛️ Congress Sessions to Remember</h3>
+        <ul>
+          <li><strong>1885 Bombay</strong> — First session, W.C. Bonnerjee president</li>
+          <li><strong>1907 Surat</strong> — Moderates vs Extremists split</li>
+          <li><strong>1916 Lucknow</strong> — Lucknow Pact; Tilak returns</li>
+          <li><strong>1920 Nagpur</strong> — Gandhi's Non-Cooperation adopted</li>
+          <li><strong>1927 Madras</strong> — Complete independence first demanded by Nehru</li>
+          <li><strong>1929 Lahore</strong> — Purna Swaraj resolution</li>
+          <li><strong>1931 Karachi</strong> — Fundamental rights &amp; economic policy</li>
+          <li><strong>1942 Bombay</strong> — Quit India resolution</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- JMI B55 ENTRANCE EXAM — TABBED PAGES -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<style>
+  /* TAB NAV */
+  .jmi-hero {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 40px 20px 0;
+    margin-top: 40px;
+  }
+  .jmi-hero-inner { padding-bottom: 0; }
+  .jmi-badge {
+    display: inline-block;
+    border: 1px solid rgba(255,153,51,0.5);
+    color: var(--saffron);
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 2px;
+    margin-bottom: 12px;
+  }
+  .jmi-hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.6rem, 4vw, 2.8rem);
+    font-weight: 900;
+    line-height: 1.1;
+    color: white;
+  }
+  .jmi-hero h2 span { color: var(--saffron); }
+  .jmi-hero p { font-size: 0.85rem; opacity: 0.65; margin-top: 6px; }
+
+  /* TAB BAR */
+  .tab-bar {
+    background: var(--navy);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    justify-content: center;
+    padding: 20px 20px 0;
+    border-bottom: 3px solid var(--saffron);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .tab-btn {
+    background: none;
+    border: none;
+    color: rgba(255,255,255,0.55);
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 10px 16px;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -3px;
+    transition: color 0.2s, border-color 0.2s;
+    white-space: nowrap;
+  }
+  .tab-btn:hover { color: white; }
+  .tab-btn.active {
+    color: var(--saffron);
+    border-bottom-color: var(--saffron);
+    font-weight: 600;
+  }
+
+  /* PAGES */
+  .jmi-page { display: none; }
+  .jmi-page.active { display: block; }
+
+  .jmi-container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* reuse existing classes from main page */
+  .jmi-section {
+    padding: 40px 0 28px;
+    border-bottom: 1px solid var(--border);
+  }
+  .jmi-section:last-child { border-bottom: none; padding-bottom: 48px; }
+</style>
+
+<!-- JMI HERO -->
+<div class="jmi-hero">
+  <div class="jmi-hero-inner">
+    <div class="jmi-badge">JMI B55 — Entrance Exam Notes</div>
+    <h2>BA Social Sciences — <span>Subject Pages</span></h2>
+    <p>Sociology · Psychology · Geography · Constitution · Social Awareness · English · Current Affairs</p>
+  </div>
+
+  <!-- TAB BAR -->
+  <nav class="tab-bar" id="jmiTabBar">
+    <button class="tab-btn active" onclick="showTab('constitution')">⚖️ Constitution</button>
+    <button class="tab-btn" onclick="showTab('social')">🤝 Social Awareness</button>
+    <button class="tab-btn" onclick="showTab('sociology')">🧑‍🤝‍🧑 Sociology</button>
+    <button class="tab-btn" onclick="showTab('geography')">🌏 Geography</button>
+    <button class="tab-btn" onclick="showTab('psychology')">🧠 Psychology</button>
+    <button class="tab-btn" onclick="showTab('english')">📖 English</button>
+    <button class="tab-btn" onclick="showTab('current')">📰 Current Affairs</button>
+  </nav>
+</div>
+
+<!-- ═══════ PAGE: CONSTITUTION ═══════ -->
+<div id="page-constitution" class="jmi-page active">
+<div class="jmi-container">
+
+  <div class="jmi-section">
+    <div class="section-label">Constituent Assembly</div>
+    <div class="section-title">Framing &amp; Drafting — Key Facts</div>
+    <div style="overflow-x:auto;margin-bottom:28px;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.85rem;background:white;border:1px solid var(--border);border-radius:4px;">
+        <thead><tr style="background:var(--navy);color:white;">
+          <th style="padding:10px 14px;text-align:left;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;">ITEM</th>
+          <th style="padding:10px 14px;text-align:left;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;">DETAIL</th>
+        </tr></thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:9px 14px;font-weight:600;color:var(--navy);">First meeting of Constituent Assembly</td><td style="padding:9px 14px;color:var(--text-muted);">9 December 1946</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:9px 14px;font-weight:600;color:var(--navy);">Temporary Chairman (first meeting)</td><td style="padding:9px 14px;color:var(--text-muted);">Dr Sachchidananda Sinha (eldest member — convention)</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:9px 14px;font-weight:600;color:var(--navy);">Permanent President</td><td style="padding:9px 14px;color:var(--text-muted);">Dr Rajendra Prasad (elected 11 Dec 1946)</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:9px 14px;font-weight:600;color:var(--navy);">Chairman, Drafting Committee</td><td style="padding:9px 14px;color:var(--text-muted);">Dr B.R. Ambedkar — 'Father of Indian Constitution'</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:9px 14px;font-weight:600;color:var(--navy);">Constitutional Adviser</td><td style="padding:9px 14px;color:var(--text-muted);">Sir B.N. Rau</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:9px 14px;font-weight:600;color:var(--navy);">Objectives Resolution</td><td style="padding:9px 14px;color:var(--text-muted);">Moved by Jawaharlal Nehru, 13 December 1946</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:9px 14px;font-weight:600;color:var(--navy);">Total members initially / after Partition</td><td style="padding:9px 14px;color:var(--text-muted);">389 initially → 299 after Partition</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:9px 14px;font-weight:600;color:var(--navy);">Constitution adopted</td><td style="padding:9px 14px;color:var(--text-muted);">26 November 1949 — Constitution Day / National Law Day</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:9px 14px;font-weight:600;color:var(--navy);">Constitution enforced</td><td style="padding:9px 14px;color:var(--text-muted);">26 January 1950 — Republic Day</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:9px 14px;font-weight:600;color:var(--navy);">Time taken to draft</td><td style="padding:9px 14px;color:var(--text-muted);">2 years, 11 months, 18 days</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:9px 14px;font-weight:600;color:var(--navy);">Sittings</td><td style="padding:9px 14px;color:var(--text-muted);">11 sessions, 165 days (114 days clause-by-clause)</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:9px 14px;font-weight:600;color:var(--navy);">Original / Current articles</td><td style="padding:9px 14px;color:var(--text-muted);">395 articles, 8 schedules, 22 parts → 448 articles, 12 schedules, 25 parts</td></tr>
+          <tr><td style="padding:9px 14px;font-weight:600;color:var(--navy);">Cost of drafting</td><td style="padding:9px 14px;color:var(--text-muted);">₹63,96,729 (~64 lakh rupees)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Preamble</div>
+    <div class="section-title">Text, Terms &amp; Key Cases</div>
+    <div class="quote-block" style="font-size:0.88rem;border-left-color:var(--navy);padding:16px 20px;margin-bottom:20px;">
+      "WE, THE PEOPLE OF INDIA, having solemnly resolved to constitute India into a <strong>SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC</strong> and to secure to all its citizens: <strong>JUSTICE</strong>, social, economic and political; <strong>LIBERTY</strong> of thought, expression, belief, faith and worship; <strong>EQUALITY</strong> of status and of opportunity; and to promote among them all <strong>FRATERNITY</strong> assuring the dignity of the individual and the unity and integrity of the Nation..."
+    </div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>🔑 Key Terms Explained</h3>
+        <ul>
+          <li><strong>Sovereign</strong> — independent, not under any foreign power</li>
+          <li><strong>Socialist</strong> — equitable wealth distribution; added by 42nd Amendment 1976</li>
+          <li><strong>Secular</strong> — no state religion; equal respect for all religions; added 1976</li>
+          <li><strong>Democratic</strong> — government by, of, for the people</li>
+          <li><strong>Republic</strong> — elected (not hereditary) head of state</li>
+          <li><strong>Justice / Liberty / Equality / Fraternity</strong> — inspired by French Revolution</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>⚖️ Important Cases &amp; Amendments</h3>
+        <ul>
+          <li><strong>Berubari Case (1960):</strong> Preamble NOT part of Constitution (later overruled)</li>
+          <li><strong>Kesavananda Bharati Case (1973):</strong> Preamble IS part of Constitution; can be amended</li>
+          <li><strong>42nd Amendment 1976:</strong> Added 'Socialist', 'Secular', 'Integrity'</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Sources</div>
+    <div class="section-title">What India Borrowed from Which Country</div>
+    <div style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.83rem;background:white;border:1px solid var(--border);border-radius:4px;">
+        <thead><tr style="background:var(--saffron);color:white;">
+          <th style="padding:9px 14px;text-align:left;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;">COUNTRY / SOURCE</th>
+          <th style="padding:9px 14px;text-align:left;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;">FEATURES BORROWED</th>
+        </tr></thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">Govt of India Act 1935</td><td style="padding:8px 14px;color:var(--text-muted);">Federal structure, Emergency provisions, Public Service Commissions, Office of Governor</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">UK (Britain)</td><td style="padding:8px 14px;color:var(--text-muted);">Parliamentary system, Rule of law, Single citizenship, Writs, Cabinet system, Bicameralism</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">USA</td><td style="padding:8px 14px;color:var(--text-muted);">Fundamental Rights, Judicial Review, Independence of judiciary, Preamble, Impeachment of President</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">Ireland</td><td style="padding:8px 14px;color:var(--text-muted);">Directive Principles of State Policy (DPSP), Nomination of Rajya Sabha members, Method of presidential election</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">Canada</td><td style="padding:8px 14px;color:var(--text-muted);">Federal system with strong centre, Residuary powers with centre, Advisory jurisdiction of Supreme Court</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">Australia</td><td style="padding:8px 14px;color:var(--text-muted);">Concurrent List, Freedom of trade/commerce, Joint sitting of Parliament</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">Germany (Weimar)</td><td style="padding:8px 14px;color:var(--text-muted);">Suspension of Fundamental Rights during Emergency</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">South Africa</td><td style="padding:8px 14px;color:var(--text-muted);">Amendment procedure (Art 368), Election of Rajya Sabha members</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">Soviet Union (USSR)</td><td style="padding:8px 14px;color:var(--text-muted);">Fundamental Duties (Art 51A), Ideals of justice in Preamble</td></tr>
+          <tr style="background:#fffbf4;"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">Japan</td><td style="padding:8px 14px;color:var(--text-muted);">Procedure established by law (Art 21)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Fundamental Rights</div>
+    <div class="section-title">Part III — Articles 12–35</div>
+    <div style="overflow-x:auto;margin-bottom:24px;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.83rem;background:white;border:1px solid var(--border);border-radius:4px;">
+        <thead><tr style="background:var(--green);color:white;">
+          <th style="padding:9px 14px;text-align:left;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;">RIGHT</th>
+          <th style="padding:9px 14px;text-align:left;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;">ARTICLES</th>
+          <th style="padding:9px 14px;text-align:left;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;">KEY PROVISIONS</th>
+        </tr></thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">Right to Equality</td><td style="padding:8px 14px;font-family:'DM Mono',monospace;font-size:11px;color:var(--saffron);">14–18</td><td style="padding:8px 14px;color:var(--text-muted);">Art 14: Equality before law | Art 15: No discrimination | Art 16: Equal opportunity | Art 17: Abolition of untouchability | Art 18: Abolition of titles</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">Right to Freedom</td><td style="padding:8px 14px;font-family:'DM Mono',monospace;font-size:11px;color:var(--saffron);">19–22</td><td style="padding:8px 14px;color:var(--text-muted);">Art 19: Six freedoms | Art 20: Protection against conviction | Art 21: Right to life &amp; liberty | Art 21A: Right to Education (6–14 yrs) | Art 22: Protection against arrest</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">Right against Exploitation</td><td style="padding:8px 14px;font-family:'DM Mono',monospace;font-size:11px;color:var(--saffron);">23–24</td><td style="padding:8px 14px;color:var(--text-muted);">Art 23: No forced labour/trafficking | Art 24: No child labour under 14 in factories/mines</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">Right to Freedom of Religion</td><td style="padding:8px 14px;font-family:'DM Mono',monospace;font-size:11px;color:var(--saffron);">25–28</td><td style="padding:8px 14px;color:var(--text-muted);">Art 25: Freedom of conscience | Art 26: Manage religious affairs | Art 27: No tax for religion | Art 28: No religious instruction in state schools</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">Cultural &amp; Educational Rights</td><td style="padding:8px 14px;font-family:'DM Mono',monospace;font-size:11px;color:var(--saffron);">29–30</td><td style="padding:8px 14px;color:var(--text-muted);">Art 29: Minorities' cultural protection | Art 30: Minorities' right to establish educational institutions</td></tr>
+          <tr style="background:#fffbf4;"><td style="padding:8px 14px;font-weight:600;color:var(--navy);">Right to Constitutional Remedies</td><td style="padding:8px 14px;font-family:'DM Mono',monospace;font-size:11px;color:var(--saffron);">32</td><td style="padding:8px 14px;color:var(--text-muted);">'Heart of Constitution' (Ambedkar) — 5 writs: Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>📜 DPSP (Part IV — Art 36–51)</h3>
+        <ul>
+          <li><strong>Non-justiciable</strong> — cannot be enforced in court</li>
+          <li>Inspired by Irish &amp; Spanish constitutions</li>
+          <li>K.T. Shah: "cheque payable at bank's convenience"</li>
+          <li><strong>Art 39</strong> — Equal pay for equal work</li>
+          <li><strong>Art 44</strong> — Uniform Civil Code</li>
+          <li><strong>Art 47</strong> — Prohibition of intoxicants</li>
+          <li><strong>Art 48A</strong> — Protect environment (added 42nd)</li>
+          <li><strong>Art 50</strong> — Separate judiciary from executive</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🎖️ Fundamental Duties (Art 51A)</h3>
+        <ul>
+          <li>Added by <strong>42nd Amendment 1976</strong> (Swaran Singh Committee)</li>
+          <li><strong>11th duty</strong> added by 86th Amendment 2002 — Not justiciable</li>
+          <li>Abide by Constitution; respect flag &amp; anthem</li>
+          <li>Uphold sovereignty, unity &amp; integrity of India</li>
+          <li>Promote harmony and spirit of brotherhood</li>
+          <li>Protect and improve natural environment</li>
+          <li>Develop scientific temper and humanism</li>
+          <li><strong>11th duty:</strong> Provide education to child (6–14 yrs)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Amendments &amp; Schedules</div>
+    <div class="section-title">Key Amendments &amp; All 12 Schedules</div>
+    <div style="overflow-x:auto;margin-bottom:24px;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.82rem;background:white;border:1px solid var(--border);border-radius:4px;">
+        <thead><tr style="background:var(--accent-gold);color:white;">
+          <th style="padding:9px 14px;text-align:left;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;">AMENDMENT</th>
+          <th style="padding:9px 14px;text-align:left;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;">YEAR</th>
+          <th style="padding:9px 14px;text-align:left;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;">KEY CHANGES</th>
+        </tr></thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 14px;font-weight:700;color:var(--navy);font-family:'DM Mono',monospace;">1st</td><td style="padding:8px 14px;color:var(--text-muted);">1951</td><td style="padding:8px 14px;color:var(--text-muted);">Added 9th Schedule; restricted right to property</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:8px 14px;font-weight:700;color:var(--navy);font-family:'DM Mono',monospace;">7th</td><td style="padding:8px 14px;color:var(--text-muted);">1956</td><td style="padding:8px 14px;color:var(--text-muted);">Reorganisation of states on linguistic basis</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 14px;font-weight:700;color:var(--navy);font-family:'DM Mono',monospace;">42nd</td><td style="padding:8px 14px;color:var(--text-muted);">1976</td><td style="padding:8px 14px;color:var(--text-muted);">Added 'Socialist', 'Secular', 'Integrity' to Preamble; added Fundamental Duties; added DPSP Art 39A, 43A, 48A</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:8px 14px;font-weight:700;color:var(--navy);font-family:'DM Mono',monospace;">44th</td><td style="padding:8px 14px;color:var(--text-muted);">1978</td><td style="padding:8px 14px;color:var(--text-muted);">Removed Right to Property from Fundamental Rights (now Art 300A)</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 14px;font-weight:700;color:var(--navy);font-family:'DM Mono',monospace;">52nd</td><td style="padding:8px 14px;color:var(--text-muted);">1985</td><td style="padding:8px 14px;color:var(--text-muted);">Anti-defection law (10th Schedule)</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:8px 14px;font-weight:700;color:var(--navy);font-family:'DM Mono',monospace;">61st</td><td style="padding:8px 14px;color:var(--text-muted);">1988</td><td style="padding:8px 14px;color:var(--text-muted);">Reduced voting age from 21 to 18 years</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 14px;font-weight:700;color:var(--navy);font-family:'DM Mono',monospace;">73rd</td><td style="padding:8px 14px;color:var(--text-muted);">1992</td><td style="padding:8px 14px;color:var(--text-muted);">Constitutional status to Panchayati Raj; Part IX; 11th Schedule (29 subjects)</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:8px 14px;font-weight:700;color:var(--navy);font-family:'DM Mono',monospace;">74th</td><td style="padding:8px 14px;color:var(--text-muted);">1992</td><td style="padding:8px 14px;color:var(--text-muted);">Constitutional status to Urban Local Bodies; Part IXA; 12th Schedule</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:8px 14px;font-weight:700;color:var(--navy);font-family:'DM Mono',monospace;">86th</td><td style="padding:8px 14px;color:var(--text-muted);">2002</td><td style="padding:8px 14px;color:var(--text-muted);">Right to Education (Art 21A) — free &amp; compulsory 6–14 yrs; 11th Fundamental Duty</td></tr>
+          <tr style="border-bottom:1px solid var(--border);background:#fffbf4;"><td style="padding:8px 14px;font-weight:700;color:var(--navy);font-family:'DM Mono',monospace;">101st</td><td style="padding:8px 14px;color:var(--text-muted);">2016</td><td style="padding:8px 14px;color:var(--text-muted);">Goods and Services Tax (GST)</td></tr>
+          <tr><td style="padding:8px 14px;font-weight:700;color:var(--navy);font-family:'DM Mono',monospace;">103rd</td><td style="padding:8px 14px;color:var(--text-muted);">2019</td><td style="padding:8px 14px;color:var(--text-muted);">10% EWS reservation in education and jobs</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>📅 All 12 Schedules</h3>
+        <ul>
+          <li><strong>1st</strong> — Names of States &amp; Union Territories</li>
+          <li><strong>2nd</strong> — Emoluments of President, Governors, Judges</li>
+          <li><strong>3rd</strong> — Forms of Oaths and Affirmations</li>
+          <li><strong>4th</strong> — Allocation of seats in Rajya Sabha</li>
+          <li><strong>5th</strong> — Scheduled Areas &amp; Tribes administration</li>
+          <li><strong>6th</strong> — Tribal areas (Assam, Meghalaya, Tripura, Mizoram)</li>
+          <li><strong>7th</strong> — Three Lists: Union (97), State (66), Concurrent (47)</li>
+          <li><strong>8th</strong> — 22 official languages of India</li>
+          <li><strong>9th</strong> — Laws protected from judicial review (1st Amendment)</li>
+          <li><strong>10th</strong> — Anti-defection law (52nd Amendment)</li>
+          <li><strong>11th</strong> — 29 Panchayati Raj subjects (73rd Amendment)</li>
+          <li><strong>12th</strong> — 18 Urban Local Bodies subjects (74th Amendment)</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🚨 Emergency Provisions (Art 352–360)</h3>
+        <ul>
+          <li><strong>National Emergency (Art 352):</strong> War, external aggression, armed rebellion<br><em style="font-size:0.8rem;color:var(--text-muted);">Proclaimed 3 times: 1962 (China), 1971 (Bangladesh), 1975 (internal — most controversial)</em></li>
+          <li style="margin-top:8px;"><strong>President's Rule (Art 356):</strong> Failure of constitutional machinery<br><em style="font-size:0.8rem;color:var(--text-muted);">S.R. Bommai case (1994) limited its misuse</em></li>
+          <li style="margin-top:8px;"><strong>Financial Emergency (Art 360):</strong> Threat to financial stability<br><em style="font-size:0.8rem;color:var(--text-muted);">Never proclaimed in India so far</em></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div></div>
+<!-- END PAGE: CONSTITUTION -->
+
+
+<!-- ═══════ PAGE: SOCIAL AWARENESS ═══════ -->
+<div id="page-social" class="jmi-page">
+<div class="jmi-container">
+
+  <div class="jmi-section">
+    <div class="section-label">Poverty &amp; Welfare</div>
+    <div class="section-title">Poverty, Hunger &amp; Social Schemes</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>💸 Poverty Lines &amp; Committees</h3>
+        <ul>
+          <li><strong>Tendulkar Committee (2009):</strong> ₹816/month rural, ₹1000/month urban (2011–12 prices)</li>
+          <li><strong>Rangarajan Committee (2014):</strong> ₹972/month rural, ₹1407/month urban</li>
+          <li><strong>Sen Index:</strong> measures poverty using headcount ratio + poverty gap + inequality among poor</li>
+          <li><strong>Types of unemployment:</strong> structural, frictional, seasonal, disguised (agriculture)</li>
+          <li><strong>Disguised unemployment:</strong> more workers than needed — removing some won't reduce output</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🏛️ Key Schemes</h3>
+        <ul>
+          <li><strong>MGNREGA (2005):</strong> 100 days guaranteed rural wage employment</li>
+          <li><strong>PMGKAY:</strong> free food grain to 81 crore beneficiaries</li>
+          <li><strong>POSHAN Abhiyan (2018):</strong> National Nutrition Mission</li>
+          <li><strong>PM POSHAN / Mid-day Meal:</strong> free meals to government school children</li>
+          <li><strong>ICDS (1975):</strong> nutrition for children under 6 and pregnant women</li>
+          <li><strong>PM Internship Scheme (2025):</strong> ₹5,000/month for 1 crore youth</li>
+          <li><strong>Global Hunger Index 2024:</strong> India rank 105/127 — 'Serious' category</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Reservations &amp; Human Rights</div>
+    <div class="section-title">Social Justice Framework</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>⚖️ Reservation Policy</h3>
+        <ul>
+          <li>SC (15%) + ST (7.5%) + OBC (27%) + EWS (10%) = <strong>59.5% total</strong></li>
+          <li><strong>Mandal Commission (1980):</strong> recommended 27% OBC; implemented 1990 by VP Singh</li>
+          <li><strong>103rd Amendment 2019:</strong> 10% EWS reservation</li>
+          <li><strong>Creamy layer:</strong> OBC income above ₹8 lakh/year — excluded from OBC reservation</li>
+          <li><strong>Indra Sawhney Case (1992):</strong> upheld 27% OBC; 50% cap on total reservation</li>
+          <li>Based on Articles 15(4), 16(4), 16(4A) of Constitution</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🌐 Human Rights Bodies</h3>
+        <ul>
+          <li><strong>NHRC:</strong> National Human Rights Commission — Protection of Human Rights Act 1993; Chairman = retired CJI</li>
+          <li><strong>UDHR:</strong> Universal Declaration of Human Rights — adopted 10 December 1948 by UN</li>
+          <li><strong>World Human Rights Day:</strong> 10 December</li>
+          <li><strong>SC/ST Atrocities Act 1989:</strong> strict punishment for atrocities against SC/ST</li>
+          <li><strong>Forest Rights Act 2006:</strong> rights of forest-dwelling communities over forest land</li>
+          <li><strong>Art 29–30:</strong> minority rights — culture, language, educational institutions</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Women &amp; Children</div>
+    <div class="section-title">Laws, Rights &amp; Firsts</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>👩 Women's Rights — Key Laws</h3>
+        <ul>
+          <li><strong>PNDT Act 1994:</strong> prohibits sex-selection and female foeticide</li>
+          <li><strong>Dowry Prohibition Act 1961:</strong> prohibits giving/taking/advertising dowry</li>
+          <li><strong>DV Act 2005:</strong> Protection of Women from Domestic Violence — civil remedy</li>
+          <li><strong>POSH Act 2013:</strong> Sexual Harassment at Workplace — Internal Complaints Committee mandatory</li>
+          <li><strong>Maternity Benefit Act 1961 (amended 2017):</strong> 26 weeks paid leave</li>
+          <li><strong>Beti Bachao Beti Padhao (2015):</strong> against female foeticide, girl education</li>
+          <li><strong>Nirbhaya Fund (2013):</strong> created after Delhi gang rape — women's safety</li>
+        </ul>
+        <div class="card-section-title" style="margin-top:12px;">Women Firsts in India</div>
+        <ul>
+          <li><strong>First woman President:</strong> Pratibha Patil (2007–2012)</li>
+          <li><strong>First woman PM:</strong> Indira Gandhi (1966–77, 1980–84)</li>
+          <li><strong>First woman Lok Sabha Speaker:</strong> Meira Kumar (2009–2014)</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>👶 Children's Rights</h3>
+        <ul>
+          <li><strong>Art 24:</strong> no child labour under 14 in factories, mines, hazardous work</li>
+          <li><strong>Art 21A:</strong> free &amp; compulsory education 6–14 years</li>
+          <li><strong>RTE Act 2009:</strong> neighbourhood schools; 25% seats for EWS</li>
+          <li><strong>Child Labour Amendment 2016:</strong> banned under 14 in all work; under 18 in hazardous</li>
+          <li><strong>POCSO Act 2012:</strong> Protection of Children from Sexual Offences</li>
+          <li><strong>Juvenile Justice Act 2015:</strong> age 16–18 in heinous crimes treated as adults</li>
+          <li><strong>Kailash Satyarthi:</strong> Bachpan Bachao Andolan — Nobel Peace Prize 2014</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Health &amp; Environment</div>
+    <div class="section-title">Public Health Facts &amp; Environmental Laws</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>🩸 Health Quick Facts</h3>
+        <ul>
+          <li><strong>Universal donor:</strong> O negative | <strong>Universal recipient:</strong> AB positive</li>
+          <li><strong>Blood pH:</strong> 7.35–7.45 — slightly alkaline (basic)</li>
+          <li><strong>Blood donation:</strong> min age 18, max 65, min weight 45 kg</li>
+          <li><strong>Malaria parasite:</strong> Plasmodium (protozoa) — female Anopheles mosquito</li>
+          <li><strong>AIDS:</strong> caused by HIV (retrovirus)</li>
+          <li><strong>Lymphocytes:</strong> white blood cells that build immunity</li>
+          <li><strong>Vitamin D:</strong> only vitamin synthesised through sunlight in skin</li>
+          <li><strong>Cancer diagnosis:</strong> Biopsy test</li>
+          <li><strong>Fluoride in toothpaste:</strong> hardens tooth enamel</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🌿 Environment Laws &amp; Agreements</h3>
+        <ul>
+          <li><strong>Stockholm Conference (1972):</strong> first international environment conference</li>
+          <li><strong>Rio/Earth Summit (1992):</strong> Agenda 21; Convention on Biological Diversity</li>
+          <li><strong>Kyoto Protocol (1997):</strong> binding GHG reduction targets for developed nations</li>
+          <li><strong>Paris Agreement (2015):</strong> limit warming to 1.5°C above pre-industrial</li>
+          <li><strong>Wildlife Protection Act 1972:</strong> Project Tiger (1973)</li>
+          <li><strong>Forest Conservation Act 1980:</strong> prior approval for forest land diversion</li>
+          <li><strong>NGT 2010:</strong> National Green Tribunal — specialised environmental court</li>
+        </ul>
+      </div>
+    </div>
+    <div style="margin-top:20px;">
+      <div class="info-box">
+        <h3>📅 Important World Days</h3>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-top:8px;">
+          <div style="font-size:0.82rem;"><strong>7 Apr</strong> — World Health Day</div>
+          <div style="font-size:0.82rem;"><strong>1 Dec</strong> — World AIDS Day</div>
+          <div style="font-size:0.82rem;"><strong>10 Oct</strong> — World Mental Health Day</div>
+          <div style="font-size:0.82rem;"><strong>11 Jul</strong> — World Population Day</div>
+          <div style="font-size:0.82rem;"><strong>19 Aug</strong> — World Humanitarian Day</div>
+          <div style="font-size:0.82rem;"><strong>11 Oct</strong> — International Day of Girl Child</div>
+          <div style="font-size:0.82rem;"><strong>2 Feb</strong> — World Wetlands Day</div>
+          <div style="font-size:0.82rem;"><strong>5 Jun</strong> — World Environment Day</div>
+          <div style="font-size:0.82rem;"><strong>21 Mar</strong> — International Day of Forests</div>
+          <div style="font-size:0.82rem;"><strong>10 Dec</strong> — World Human Rights Day</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Governance</div>
+    <div class="section-title">RTI, Social Reforms &amp; Citizen Rights</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>🏛️ RTI &amp; Governance</h3>
+        <ul>
+          <li><strong>RTI Act 2005:</strong> citizens can request info from public authorities within 30 days</li>
+          <li><strong>Lok Pal Act 2013:</strong> anti-corruption ombudsman at central level</li>
+          <li><strong>Lok Ayukta:</strong> state-level ombudsman against corruption</li>
+          <li><strong>Consumer Protection Act 2019:</strong> Central Consumer Protection Authority (CCPA)</li>
+          <li><strong>Consumer Forum:</strong> District → State → National Commission</li>
+          <li><strong>PM Jan Dhan Yojana (2014):</strong> zero balance bank accounts</li>
+          <li><strong>Aadhaar Act 2016:</strong> biometric identity — UIDAI</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🏺 19th-Century Social Reform Movements</h3>
+        <ul>
+          <li><strong>Brahmo Samaj (1828):</strong> Raja Ram Mohan Roy — against sati, child marriage; widows' rights</li>
+          <li><strong>Prarthna Samaj (1867):</strong> Atmaram Pandurang — Maharashtra</li>
+          <li><strong>Arya Samaj (1875):</strong> Swami Dayanand Saraswati — 'Back to Vedas'</li>
+          <li><strong>Satyashodhak Samaj (1873):</strong> Jyotirao Phule — anti-caste; women's education</li>
+          <li><strong>Ramakrishna Mission (1897):</strong> Swami Vivekananda — service as worship</li>
+          <li><strong>Aligarh Movement (1875):</strong> Sir Syed Ahmad Khan — modern education for Muslims</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div></div>
+<!-- END PAGE: SOCIAL AWARENESS -->
+
+
+<!-- ═══════ PAGE: SOCIOLOGY ═══════ -->
+<div id="page-sociology" class="jmi-page">
+<div class="jmi-container">
+
+  <div class="jmi-section">
+    <div class="section-label">Classical Thinkers</div>
+    <div class="section-title">Founding Theorists of Sociology</div>
+    <div class="fighters-grid">
+      <div class="fighter-card">
+        <div class="card-header"><div class="fighter-name">Auguste Comte</div><div class="fighter-title">Father of Sociology</div><div class="fighter-dates">1798–1857</div></div>
+        <div class="card-body">
+          <ul>
+            <li>Coined the term 'Sociology' in <strong>1838</strong></li>
+            <li><strong>Positivism</strong> — society can be studied scientifically</li>
+            <li><strong>Three stages</strong> of knowledge: Theological → Metaphysical → Positive</li>
+            <li>Social Statics (structure) vs Social Dynamics (change)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="fighter-card">
+        <div class="card-header navy-border"><div class="fighter-name">Emile Durkheim</div><div class="fighter-title">Social Facts &amp; Functionalism</div><div class="fighter-dates">1858–1917</div></div>
+        <div class="card-body">
+          <ul>
+            <li><strong>Social Facts:</strong> external, constraining, independent of individuals</li>
+            <li><strong>Anomie:</strong> normlessness — breakdown of social norms</li>
+            <li><strong>Mechanical solidarity</strong> (pre-industrial, similarity) vs <strong>Organic solidarity</strong> (industrial, interdependence)</li>
+            <li>Suicide study (1897): Egoistic, Altruistic, Anomic, Fatalistic types</li>
+            <li>Functionalism rests on organic analogy</li>
+          </ul>
+        </div>
+      </div>
+      <div class="fighter-card">
+        <div class="card-header green-border"><div class="fighter-name">Max Weber</div><div class="fighter-title">Social Action &amp; Bureaucracy</div><div class="fighter-dates">1864–1920</div></div>
+        <div class="card-body">
+          <ul>
+            <li><strong>Social Action</strong> — behaviour with subjective meaning</li>
+            <li><strong>Ideal Types</strong> — analytical constructs for comparison</li>
+            <li><strong>Bureaucracy</strong> — rational-legal authority</li>
+            <li><em>Protestant Ethic and the Spirit of Capitalism</em></li>
+            <li><strong>3 dimensions of stratification:</strong> Class + Status + Party</li>
+          </ul>
+        </div>
+      </div>
+      <div class="fighter-card">
+        <div class="card-header gold-border"><div class="fighter-name">Karl Marx</div><div class="fighter-title">Historical Materialism</div><div class="fighter-dates">1818–1883</div></div>
+        <div class="card-body">
+          <ul>
+            <li><strong>Historical Materialism:</strong> economic base determines superstructure</li>
+            <li><strong>Bourgeoisie vs Proletariat</strong> — class conflict drives history</li>
+            <li><strong>Alienation:</strong> workers estranged from product, process, others</li>
+            <li><em>Communist Manifesto</em> (with Engels)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="fighter-card">
+        <div class="card-header"><div class="fighter-name">Indian Sociologists</div><div class="fighter-title">Key Concepts</div></div>
+        <div class="card-body">
+          <ul>
+            <li><strong>M.N. Srinivas:</strong> Sanskritization, Dominant Caste, Westernization</li>
+            <li><strong>G.S. Ghurye:</strong> Caste and Race in India; Father of Indian Sociology</li>
+            <li><strong>C.H. Cooley:</strong> Looking Glass Self</li>
+            <li><strong>G.H. Mead:</strong> 'I' and 'Me'; Role-taking; Significant Others</li>
+            <li><strong>Benedict Anderson:</strong> Nation as 'imagined political communities'</li>
+            <li><strong>Robert K. Merton:</strong> Relative deprivation; Social dysfunction</li>
+            <li><strong>Bourdieu:</strong> Cultural + Economic + Social Capital</li>
+          </ul>
+        </div>
+      </div>
+      <div class="fighter-card">
+        <div class="card-header navy-border"><div class="fighter-name">Malthus &amp; Population</div><div class="fighter-title">Demographics</div></div>
+        <div class="card-body">
+          <ul>
+            <li><strong>Malthus:</strong> population grows geometrically, food arithmetically</li>
+            <li><strong>Year of Great Divide:</strong> 1921 — India's demographic turning point</li>
+            <li>First TV in India: <strong>1959, Delhi</strong></li>
+            <li><strong>HUM LOG (1984):</strong> first soap opera in India</li>
+            <li><strong>Bombay Samachar (1822):</strong> oldest newspaper — Gujarati; Fardooni Murzban</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Stratification &amp; Movements</div>
+    <div class="section-title">Social Structure, Caste &amp; Social Movements</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>📊 Social Stratification</h3>
+        <ul>
+          <li><strong>Caste:</strong> ascribed, hierarchical, endogamous, ritual purity basis</li>
+          <li><strong>Satyashodhak Samaj (1873):</strong> Jyotirao Phule — anti-caste</li>
+          <li><strong>Untouchability abolished:</strong> Article 17 of Constitution</li>
+          <li><strong>Gender:</strong> Patriarchy — male dominance; PNDT Act 1994 against sex-selection</li>
+          <li><strong>Apartheid:</strong> South Africa's racial separation policy 1948–1994</li>
+          <li><strong>Affirmative action:</strong> state intervention to bring marginalised groups into mainstream</li>
+          <li><strong>Sanskritization (M.N. Srinivas):</strong> lower castes adopt upper caste customs for mobility</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>✊ Social Movements</h3>
+        <ul>
+          <li><strong>Chipko Movement (1973):</strong> forest conservation — 'Unquiet Woods' by Ramachandra Guha</li>
+          <li><strong>Narmada Bachao Andolan:</strong> Medha Patekar — against Sardar Sarovar dam</li>
+          <li><strong>Reformative movements:</strong> partial change — e.g., Brahmo Samaj</li>
+          <li><strong>Revolutionary movements:</strong> total change — e.g., Naxalite movement</li>
+          <li><strong>Counter movements:</strong> defend status quo — e.g., Dharma Sabha (defended Sati)</li>
+          <li><strong>Periyar (E.V. Ramasamy):</strong> Self-Respect Movement; anti-Brahmin; rationalism</li>
+          <li><strong>Sri Narayan Guru:</strong> Kerala; upliftment of Ezhava community; temple entry</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div></div>
+<!-- END PAGE: SOCIOLOGY -->
+
+
+<!-- ═══════ PAGE: GEOGRAPHY ═══════ -->
+<div id="page-geography" class="jmi-page">
+<div class="jmi-container">
+
+  <div class="jmi-section">
+    <div class="section-label">Indian Rivers</div>
+    <div class="section-title">River Systems &amp; Key Facts</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>🏔️ Himalayan Rivers (Perennial)</h3>
+        <ul>
+          <li><strong>Panchnad:</strong> Jhelum, Chenab, Ravi, Beas, Sutlej — NOT Indus</li>
+          <li><strong>Brahmaputra:</strong> Tsangpo (Tibet) → Dihang (Arunachal) → Brahmaputra (Assam)</li>
+          <li><strong>Kosi</strong> = Sorrow of Bihar | <strong>Damodar</strong> = Sorrow of Bengal</li>
+          <li><strong>Godavari:</strong> longest peninsular river — 'Dakshin Ganga'</li>
+          <li><strong>10-degree channel:</strong> separates Andaman from Nicobar Islands</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🌊 River Basics</h3>
+        <ul>
+          <li><strong>Dendritic drainage:</strong> tree-branch pattern on uniform rock (most common)</li>
+          <li><strong>Centripetal drainage:</strong> rivers flow inward to a central depression</li>
+          <li><strong>Khadar:</strong> newer alluvial soil — fertile, near river</li>
+          <li><strong>Bhangar:</strong> older alluvial soil — less fertile, on higher ground</li>
+          <li><strong>Karewas:</strong> glacial clay deposits in Kashmir — key for saffron cultivation</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Physical Geography</div>
+    <div class="section-title">Climate, Earth &amp; Indian Geography</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>🌐 Key Geographic Facts</h3>
+        <ul>
+          <li><strong>IST</strong> = GMT + 5:30 hrs | Standard meridian: <strong>82°30'E</strong> (Mirzapur, UP)</li>
+          <li><strong>Continental shelf:</strong> 0–200m depth — richest fishing zone</li>
+          <li><strong>L-waves (Surface waves):</strong> most destructive earthquake waves</li>
+          <li><strong>Coriolis force:</strong> right deflection in Northern Hemisphere (due to Earth's rotation)</li>
+          <li><strong>Thorn forests:</strong> &lt;50cm rain | <strong>Moist deciduous:</strong> 100–200cm</li>
+          <li><strong>Koppen:</strong> most widely used climate classification</li>
+          <li><strong>Highest cloud:</strong> Cirrus (&gt;6000m) | <strong>Lowest:</strong> Stratus</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🗺️ World Geography</h3>
+        <ul>
+          <li><strong>Longest land border with India:</strong> Bangladesh (~4,156 km)</li>
+          <li>7 major tectonic plates; Arabian = minor plate</li>
+          <li><strong>India forest cover:</strong> 21.76% (ISFR 2023); increased 1,445 sq km</li>
+          <li><strong>Largest forest by area:</strong> Madhya Pradesh</li>
+          <li><strong>Largest mangrove:</strong> Sundarbans (West Bengal/Bangladesh)</li>
+          <li><strong>India UNESCO biosphere reserves:</strong> 12</li>
+          <li><strong>India NDC target:</strong> 45% reduction in emission intensity by 2030</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Environment</div>
+    <div class="section-title">Environmental Laws, Agreements &amp; Facts</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>🌍 International Agreements</h3>
+        <ul>
+          <li><strong>Stockholm Conference (1972):</strong> first international environment conference — India participated</li>
+          <li><strong>Earth Summit / Rio (1992):</strong> Agenda 21; Convention on Biological Diversity</li>
+          <li><strong>Kyoto Protocol (1997):</strong> binding GHG reduction targets for developed nations</li>
+          <li><strong>Paris Agreement (2015):</strong> limit global warming to 1.5°C above pre-industrial</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>📋 Indian Environmental Laws</h3>
+        <ul>
+          <li><strong>Wildlife Protection Act 1972:</strong> Project Tiger (1973)</li>
+          <li><strong>Forest Conservation Act 1980:</strong> prior approval for diversion of forest land</li>
+          <li><strong>Environment Protection Act 1986:</strong> umbrella act; powers to Ministry of Environment</li>
+          <li><strong>Biological Diversity Act 2002:</strong> conservation of biological diversity</li>
+          <li><strong>NGT 2010:</strong> National Green Tribunal — specialised environmental court (NOT a constitutional body)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div></div>
+<!-- END PAGE: GEOGRAPHY -->
+
+
+<!-- ═══════ PAGE: PSYCHOLOGY ═══════ -->
+<div id="page-psychology" class="jmi-page">
+<div class="jmi-container">
+
+  <div class="jmi-section">
+    <div class="section-label">History &amp; Theories</div>
+    <div class="section-title">Major Theorists &amp; Schools</div>
+    <div class="fighters-grid">
+      <div class="fighter-card">
+        <div class="card-header"><div class="fighter-name">Wilhelm Wundt</div><div class="fighter-title">Founder of Psychology</div><div class="fighter-dates">1832–1920</div></div>
+        <div class="card-body">
+          <ul><li>First psychology lab: Leipzig, <strong>1879</strong></li><li>Structuralism — introspection method</li></ul>
+        </div>
+      </div>
+      <div class="fighter-card">
+        <div class="card-header navy-border"><div class="fighter-name">Sigmund Freud</div><div class="fighter-title">Psychoanalysis</div><div class="fighter-dates">1856–1939</div></div>
+        <div class="card-body">
+          <ul><li>Psychoanalysis theory</li><li>Structure of mind: id / ego / superego</li><li>Role of unconscious in behaviour</li></ul>
+        </div>
+      </div>
+      <div class="fighter-card">
+        <div class="card-header green-border"><div class="fighter-name">Carl Jung</div><div class="fighter-title">Analytical Psychology</div><div class="fighter-dates">1875–1961</div></div>
+        <div class="card-body">
+          <ul><li>Collective unconscious and archetypes</li><li>Introversion / extraversion personality types</li></ul>
+        </div>
+      </div>
+      <div class="fighter-card">
+        <div class="card-header gold-border"><div class="fighter-name">Erik Erikson</div><div class="fighter-title">8 Stages of Development</div><div class="fighter-dates">1902–1994</div></div>
+        <div class="card-body">
+          <ul><li>8 stages of psychosocial development</li><li>Adolescence = <strong>Identity vs Role Confusion</strong></li></ul>
+        </div>
+      </div>
+      <div class="fighter-card">
+        <div class="card-header"><div class="fighter-name">Jean Piaget</div><div class="fighter-title">Cognitive Development</div><div class="fighter-dates">1896–1980</div></div>
+        <div class="card-body">
+          <ul><li>4 cognitive stages of development</li><li>Key concepts: schema, assimilation, accommodation</li></ul>
+        </div>
+      </div>
+      <div class="fighter-card">
+        <div class="card-header navy-border"><div class="fighter-name">Abraham Maslow</div><div class="fighter-title">Hierarchy of Needs</div><div class="fighter-dates">1908–1970</div></div>
+        <div class="card-body">
+          <ul>
+            <li>Hierarchy of 5 needs (bottom to top):</li>
+            <li>Physiological → Safety → Love &amp; Belonging → Esteem → <strong>Self-Actualization</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Memory, Cognition &amp; Behaviour</div>
+    <div class="section-title">Key Concepts for the Exam</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>💭 Memory &amp; Cognition</h3>
+        <ul>
+          <li><strong>Stage model (Atkinson-Shiffrin):</strong> Sensory Memory → Short-term (~20–30 sec, 7 items) → Long-term (unlimited)</li>
+          <li><strong>Chunking:</strong> grouping stimuli as a single unit — aids memory</li>
+          <li><strong>Metacognition:</strong> thinking about one's own thinking</li>
+          <li><strong>Sapir-Whorf Hypothesis:</strong> language shapes/determines thought (linguistic relativity)</li>
+          <li><strong>Guilford:</strong> Convergent thinking (one correct answer) vs Divergent thinking (many creative answers)</li>
+          <li><strong>Eysenck:</strong> 2 personality dimensions</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🧩 Behaviour &amp; Disorders</h3>
+        <ul>
+          <li><strong>Aptitude:</strong> natural potential to acquire a skill</li>
+          <li><strong>Achievement:</strong> what has already been learned/mastered</li>
+          <li><strong>Dyslexia:</strong> difficulty in reading (NOT writing or speaking)</li>
+          <li><strong>Attention:</strong> selective filtering process</li>
+          <li><strong>Authoritative parenting:</strong> warm + firm — best child outcomes</li>
+          <li><strong>NBRC:</strong> National Brain Research Centre — Gurugram, Haryana</li>
+          <li><strong>NAOP India:</strong> founded 1989</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div></div>
+<!-- END PAGE: PSYCHOLOGY -->
+
+
+<!-- ═══════ PAGE: ENGLISH ═══════ -->
+<div id="page-english" class="jmi-page">
+<div class="jmi-container">
+
+  <div class="jmi-section">
+    <div class="section-label">Vocabulary</div>
+    <div class="section-title">Words, Synonyms &amp; Antonyms</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>📖 Key Vocabulary (Synonyms)</h3>
+        <ul>
+          <li><strong>Resilient</strong> = Strong / Tough</li>
+          <li><strong>Sanguine</strong> = Optimistic</li>
+          <li><strong>Nebulous</strong> = Vague / Unclear</li>
+          <li><strong>Dissolute</strong> = Immoral / Corrupt</li>
+          <li><strong>Procrastinate</strong> = Postpone / Delay</li>
+          <li><strong>Ameliorate</strong> = Improve / Make better</li>
+          <li><strong>Audacious</strong> = Bold / Daring</li>
+          <li><strong>Frugal</strong> = Economical / Thrifty</li>
+          <li><strong>Abjure</strong> = Renounce / Give up</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>↔️ Antonyms (Exam Favourites)</h3>
+        <ul>
+          <li>Ameliorate ↔ <strong>Worsen</strong></li>
+          <li>Abjure ↔ <strong>Adhere</strong></li>
+          <li>Audacious ↔ <strong>Timid</strong></li>
+          <li>Frugal ↔ <strong>Extravagant</strong></li>
+          <li>Resilient ↔ <strong>Fragile</strong></li>
+          <li>Sanguine ↔ <strong>Pessimistic</strong></li>
+          <li>Nebulous ↔ <strong>Clear / Definite</strong></li>
+          <li>Dissolute ↔ <strong>Virtuous</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">One-Word Substitutions</div>
+    <div class="section-title">Killing of / Study of / Lover of</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>💀 -cide words (killings)</h3>
+        <ul>
+          <li><strong>Fratricide</strong> = killing of a brother</li>
+          <li><strong>Patricide</strong> = killing of a father</li>
+          <li><strong>Regicide</strong> = killing of a king</li>
+          <li><strong>Infanticide</strong> = killing of an infant</li>
+          <li><strong>Matricide</strong> = killing of a mother</li>
+          <li><strong>Homicide</strong> = killing of a human</li>
+          <li><strong>Genocide</strong> = killing of a race/community</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🔤 Other Key Substitutions</h3>
+        <ul>
+          <li><strong>Sojourn</strong> = a short stay or visit</li>
+          <li><strong>Omniscient</strong> = all-knowing</li>
+          <li><strong>Misanthrope</strong> = one who hates humanity</li>
+          <li><strong>Altruist</strong> = one who selflessly helps others</li>
+          <li><strong>Bibliophile</strong> = lover of books</li>
+          <li><strong>Posthumous</strong> = after death</li>
+          <li><strong>Infallible</strong> = one who cannot make mistakes</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Idioms &amp; Grammar</div>
+    <div class="section-title">Idioms, Phrases &amp; Grammar Rules</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>💬 Idioms to Remember</h3>
+        <ul>
+          <li><strong>Face the music</strong> = accept punishment or consequences</li>
+          <li><strong>White elephant</strong> = costly but useless possession</li>
+          <li><strong>Left-handed compliment</strong> = insincere or backhand praise</li>
+          <li><strong>Through thick and thin</strong> = under all conditions</li>
+          <li><strong>Make both ends meet</strong> = manage on limited income</li>
+          <li><strong>Bird's eye view</strong> = broad, general overview</li>
+          <li><strong>Fall out with</strong> = quarrel with someone</li>
+          <li><strong>Burn midnight oil</strong> = work very late into the night</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>📝 Grammar Rules</h3>
+        <ul>
+          <li><strong>'Many a'</strong> + singular verb: "Many a traveler <em>has</em> seen..."</li>
+          <li><strong>Comparatives:</strong> "parks of Delhi...than <em>those</em> of Mumbai" (not 'that')</li>
+          <li><strong>Indirect speech — yes/no question:</strong> asked <em>if/whether</em></li>
+          <li><strong>Indirect speech — wh-question:</strong> asked + wh-word</li>
+          <li><strong>Exclamatory indirect:</strong> "exclaimed that it was a very..."</li>
+          <li><strong>Spelling care:</strong> Concurrence, Referendum, Spoonful (common exam errors)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div></div>
+<!-- END PAGE: ENGLISH -->
+
+
+<!-- ═══════ PAGE: CURRENT AFFAIRS ═══════ -->
+<div id="page-current" class="jmi-page">
+<div class="jmi-container">
+
+  <div class="jmi-section">
+    <div class="section-label">2024–2026</div>
+    <div class="section-title">Sports, Awards &amp; Events</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>🏅 Sports &amp; Awards</h3>
+        <ul>
+          <li><strong>Paris Olympics 2024:</strong> India 6 medals (1G–1S–4B); Neeraj Chopra = Gold (javelin)</li>
+          <li><strong>Manu Bhaker:</strong> 2 Bronze — first Indian to win 2 medals in a single Olympics</li>
+          <li><strong>ICC Champions Trophy 2025:</strong> India won; defeated New Zealand in final</li>
+          <li><strong>Nobel Literature 2024:</strong> Han Kang (South Korea) — first Asian woman</li>
+          <li><strong>Nobel Peace 2024:</strong> Nihon Hidankyo (Japan) — Hiroshima &amp; Nagasaki atomic bomb survivors group</li>
+          <li><strong>Padma Vibhushan 2026 (posthumous):</strong> Sharda Sinha (Bhojpuri/Maithili folk singer)</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🌍 Global Events</h3>
+        <ul>
+          <li><strong>Donald Trump:</strong> 47th US President from 20 January 2025</li>
+          <li><strong>Assad fell Dec 2024</strong> — Syria; end of ~50-year Baath rule</li>
+          <li><strong>Operation Sindoor (2025):</strong> India struck 9 terror camps in Pakistan and PoK — response to Pahalgam terror attack (April 2025), which killed 26 tourists</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Policy &amp; Law</div>
+    <div class="section-title">New Laws, Schemes &amp; Budgets</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>⚖️ New Laws — 2024</h3>
+        <ul>
+          <li><strong>3 new criminal laws (1 July 2024):</strong></li>
+          <li><strong>BNS</strong> — Bharatiya Nyaya Sanhita (replaces IPC)</li>
+          <li><strong>BNSS</strong> — Bharatiya Nagarik Suraksha Sanhita (replaces CrPC)</li>
+          <li><strong>BSA</strong> — Bharatiya Sakshya Adhiniyam (replaces Indian Evidence Act)</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🏛️ Government Schemes &amp; Budget</h3>
+        <ul>
+          <li><strong>Unified Pension Scheme (1 April 2025):</strong> 50% of last 12-month avg salary as pension for 25+ yrs service</li>
+          <li><strong>Budget 2025–26:</strong> No income tax up to ₹12 lakh; capex ₹11.21 lakh crore</li>
+          <li><strong>PM Internship Scheme:</strong> ₹5,000/month; 1 crore youth; top 500 companies</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">Rankings 2024–25</div>
+    <div class="section-title">India in Global Indices</div>
+    <div class="facts-grid">
+      <div class="fact-card"><span class="fact-number" style="font-size:1.3rem;">130/193</span><div class="fact-label">HDI Rank (2024) — 0.685</div></div>
+      <div class="fact-card"><span class="fact-number" style="font-size:1.3rem;">105/127</span><div class="fact-label">Global Hunger Index 2024 — 'Serious'</div></div>
+      <div class="fact-card"><span class="fact-number" style="font-size:1.3rem;">159/180</span><div class="fact-label">Press Freedom Index 2024</div></div>
+      <div class="fact-card"><span class="fact-number" style="font-size:1.3rem;">21.76%</span><div class="fact-label">India Forest Cover (ISFR 2023) +1,445 sq km</div></div>
+    </div>
+  </div>
+
+  <div class="jmi-section">
+    <div class="section-label">GK &amp; Polity Quick Facts</div>
+    <div class="section-title">Miscellaneous Facts for the Exam</div>
+    <div class="two-col">
+      <div class="info-box">
+        <h3>🏛️ Polity Quick Reference</h3>
+        <ul>
+          <li><strong>Finance Commission:</strong> Art 280 — appointed by President every 5 years</li>
+          <li><strong>Rajya Sabha special power:</strong> create new All-India Services (Art 312)</li>
+          <li><strong>Art 32:</strong> Right to Constitutional Remedies — 'Heart of Constitution'</li>
+          <li><strong>Preamble amended:</strong> 42nd Amendment 1976 — Socialist, Secular, Integrity</li>
+          <li><strong>Simon Commission 1927:</strong> boycotted — all English members</li>
+          <li><strong>Morley-Minto 1909:</strong> separate Muslim electorate</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        <h3>🔬 Science &amp; Miscellaneous</h3>
+        <ul>
+          <li><strong>Lymphocytes:</strong> immunity cells (white blood cells)</li>
+          <li><strong>Hypothalamus:</strong> body's thermostat — regulates temperature</li>
+          <li><strong>Vitamin D:</strong> synthesised in skin through sunlight</li>
+          <li><strong>Malarial parasite:</strong> Plasmodium (protozoa)</li>
+          <li><strong>pH of blood:</strong> 7.35–7.45 (slightly basic)</li>
+          <li><strong>Fluoride:</strong> hardens tooth enamel</li>
+          <li><strong>ISRO</strong> = Indian Space Research Organisation</li>
+          <li><strong>Pritzker Prize</strong> = Architecture's highest honour</li>
+          <li><strong>Sen Index</strong> = Poverty measurement tool</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div></div>
+<!-- END PAGE: CURRENT AFFAIRS -->
+
+<!-- TAB JAVASCRIPT -->
+<script>
+function showTab(tabId) {
+  // Hide all pages
+  document.querySelectorAll('.jmi-page').forEach(p => p.classList.remove('active'));
+  // Deactivate all buttons
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  // Show target page
+  document.getElementById('page-' + tabId).classList.add('active');
+  // Activate clicked button
+  event.currentTarget.classList.add('active');
+  // Scroll to tab bar
+  document.getElementById('jmiTabBar').scrollIntoView({behavior:'smooth', block:'start'});
+}
+</script>
+
+<footer>
+  <div class="flag-stripe"><div class="s1"></div><div class="s2"></div><div class="s3"></div></div>
+  <p style="margin-top:16px;">India's Independence Movement Study Notes &nbsp;|&nbsp; 1757 – 1947 &nbsp;|&nbsp; <em>Satyameva Jayate</em> — Truth Alone Triumphs</p>
+  <p style="margin-top:6px;opacity:0.5;font-size:0.75rem;">JMI B55 Entrance Exam Section &nbsp;|&nbsp; BA Social Sciences &nbsp;|&nbsp; Updated April 2026</p>
+</footer>
+
+</body>
+</html>
